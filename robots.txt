@@ -1,0 +1,33 @@
+# robots.txt — OTTO Mobilier
+# Allow all reputable crawlers
+
+User-agent: *
+Allow: /
+Disallow: /tmp/
+Disallow: /*.json$
+Crawl-delay: 1
+
+# Sitemap
+Sitemap: https://otto.info.ro/sitemap.xml
+
+# Common asset folders are allowed
+Allow: /catalog/
+Allow: /parteneri/
+Allow: /*.css$
+Allow: /*.js$
+Allow: /*.png$
+Allow: /*.jpg$
+Allow: /*.svg$
+
+# Bad bots blocked
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /

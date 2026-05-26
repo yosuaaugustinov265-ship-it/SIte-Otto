@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="64x64" href="favicon-64.png">
+<link rel="icon" type="image/png" sizes="128x128" href="favicon-128.png">
+<link rel="apple-touch-icon" href="favicon-128.png">
+<link rel="shortcut icon" href="favicon.png">
+<title>Fronturi NETT FRONT — 11.302 fronturi premium | OTTO</title>
+<meta name="description" content="11.302 fronturi NETT FRONT pentru mobilier — uși MDF înfoliate, vopsite, lacuite. Disponibile prin partener OTTO Mobilier.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://otto.info.ro/fronturi.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fronturi NETT FRONT | OTTO">
+<meta property="og:description" content="11.302 fronturi NETT FRONT pentru mobilier disponibile prin OTTO.">
+<meta property="og:url" content="https://otto.info.ro/fronturi.html">
+<meta name="theme-color" content="#FF8800">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+:root {
+  --orange: #FF8800; --orange-deep: #E67500; --orange-light: #FFA033;
+  --cream-1: #F5E6BC; --cream-2: #FFF8E1;
+  --dark: #1A1A1A; --text: #1A1A1A; --text-soft: #4A4540; --text-mute: #8A8175;
+  --serif: 'Cormorant Garamond', Georgia, serif;
+  --sans: 'DM Sans', system-ui, sans-serif;
+  --ease: cubic-bezier(.2,.85,.3,1);
+}
+html { scroll-behavior: smooth; }
+body { font-family: var(--sans); background: #FFFFFF; color: var(--text); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+body.has-topbar { padding-top: 38px; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+button { font: inherit; cursor: pointer; background: none; border: none; color: inherit; }
+
+.topbar { position: fixed; top: 0; left: 0; right: 0; z-index: 99; background: var(--dark); color: rgba(255,255,255,0.85); height: 38px; padding: 0 clamp(1rem, 4vw, 4rem); display: flex; align-items: center; justify-content: flex-end; gap: 1.5rem; font-size: 13px; letter-spacing: 0.05em; border-bottom: 1px solid rgba(230,215,184,0.25); white-space: nowrap; }
+.topbar-phone { color: rgba(255,255,255,0.85); text-decoration: none; display: inline-flex; align-items: center; gap: 0.4rem; transition: color 0.25s; }
+.topbar-phone:hover { color: var(--orange-light); }
+.topbar-phone-label { color: var(--orange); font-weight: 500; text-transform: uppercase; letter-spacing: 0.14em; font-size: 11px; }
+.topbar-search-btn { display: inline-flex; align-items: center; gap: 0.5rem; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--orange); border: 1px solid rgba(255,136,0,0.4); padding: 5px 12px; text-decoration: none; transition: all 0.25s; }
+.topbar-search-btn:hover { background: rgba(255,136,0,0.12); border-color: var(--orange); }
+.topbar-search-btn svg { width: 13px; height: 13px; stroke: currentColor; fill: none; stroke-width: 2; }
+@media (max-width: 760px) {
+  .topbar { gap: 0.8rem; font-size: 11px; padding: 0 0.8rem; }
+  .topbar-phone-label { font-size: 10px; letter-spacing: 0.08em; }
+  .topbar-search-btn { padding: 4px 8px; font-size: 10px; }
+}
+
+nav.site-nav { position: fixed; top: 38px; left: 0; right: 0; z-index: 90; display: flex; align-items: center; justify-content: space-between; padding: 1.1rem clamp(1rem, 4vw, 4rem); background: #FFFFFF; border-bottom: 1px solid rgba(0,0,0,0.06); transition: padding 0.35s, background 0.4s var(--ease), box-shadow 0.35s, border-color 0.4s; }
+nav.site-nav.scrolled { padding: 0.7rem clamp(1rem, 4vw, 4rem); background: #FFFFFF; box-shadow: 0 4px 30px rgba(0,0,0,0.08); }
+.nav-logo { text-decoration: none; display: flex; align-items: center; }
+.nav-logo-img { height: 65px; width: auto; transition: height 0.35s; }
+nav.site-nav.scrolled .nav-logo-img { height: 52px; }
+.nav-links { display: flex; gap: 2rem; list-style: none; }
+.nav-links a { font-size: 0.78rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--text-soft); text-decoration: none; transition: color 0.3s; position: relative; }
+.nav-links a::after { content: ''; position: absolute; bottom: -6px; left: 0; width: 0; height: 1px; background: var(--orange); transition: width 0.4s var(--ease); }
+.nav-links a:hover, .nav-links a.active { color: var(--orange); }
+.nav-links a:hover::after, .nav-links a.active::after { width: 100%; }
+.nav-cta { font-size: 0.76rem; letter-spacing: 0.2em; text-transform: uppercase; color: #fff; background: var(--orange); padding: 0.85rem 1.7rem; text-decoration: none; transition: background 0.3s, transform 0.2s; }
+.nav-cta:hover { background: var(--orange-deep); transform: translateY(-1px); }
+.menu-toggle { display: none; width: 40px; height: 40px; flex-direction: column; align-items: center; justify-content: center; gap: 5px; }
+.menu-toggle span { display: block; width: 24px; height: 2px; background: var(--orange); transition: transform 0.35s, opacity 0.25s; }
+.menu-toggle.active span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.menu-toggle.active span:nth-child(2) { opacity: 0; }
+.menu-toggle.active span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+.mobile-menu { position: fixed; inset: 0; background: rgba(255,255,255,0.98); backdrop-filter: blur(20px); z-index: 100; padding: 6rem 2rem 2rem; display: none; flex-direction: column; overflow-y: auto; opacity: 0; pointer-events: none; transition: opacity 0.35s; }
+.mobile-menu.active { opacity: 1; pointer-events: auto; }
+.mobile-menu a { display: block; padding: 1.2rem 0; border-bottom: 1px solid rgba(255,136,0,0.15); font-size: 1.4rem; font-family: var(--serif); color: var(--text); text-decoration: none; }
+.mobile-menu a:hover, .mobile-menu a.active { color: var(--orange); padding-left: 0.5rem; }
+.mobile-menu-cta { margin-top: 2rem; text-align: center; padding: 1rem 2rem !important; background: var(--orange); color: #fff !important; border-bottom: none !important; text-transform: uppercase; letter-spacing: 0.18em; font-size: 0.85rem !important; font-family: var(--sans) !important; }
+@media (max-width: 900px) {
+  .nav-links, .nav-cta { display: none; }
+  .menu-toggle { display: flex; }
+  .mobile-menu { display: flex; }
+  nav.site-nav { padding: 0.7rem 1.2rem; }
+  .nav-logo-img { height: 48px; }
+}
+
+.breadcrumb { max-width: 1400px; margin: 0 auto; padding: 1.4rem clamp(1.5rem, 6vw, 6rem) 0.4rem; font-size: 13px; color: var(--text-mute); }
+.breadcrumb a { color: var(--text-mute); text-decoration: none; transition: color 0.25s; }
+.breadcrumb a:hover { color: var(--orange); }
+
+footer.site-footer { background: var(--dark); color: rgba(255,255,255,0.85); padding: 4rem clamp(1.5rem, 6vw, 6rem) 2rem; }
+.footer-grid { max-width: 1400px; margin: 0 auto; display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 3rem; padding-bottom: 3rem; border-bottom: 1px solid rgba(255,255,255,0.1); }
+.footer-brand img { height: 60px; width: auto; margin-bottom: 1.2rem; filter: brightness(0) invert(1); opacity: 0.95; }
+.footer-brand p { color: rgba(255,255,255,0.6); font-size: 0.9rem; line-height: 1.6; max-width: 320px; }
+.footer-col h4 { font-family: var(--serif); font-size: 1.05rem; font-weight: 400; color: #fff; margin-bottom: 1.2rem; }
+.footer-col a { display: block; font-size: 0.88rem; color: rgba(255,255,255,0.7); text-decoration: none; margin-bottom: 0.7rem; transition: color 0.3s, padding-left 0.3s; }
+.footer-col a:hover { color: var(--orange); padding-left: 6px; }
+.footer-bottom { max-width: 1400px; margin: 0 auto; padding-top: 2rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; color: rgba(255,255,255,0.5); font-size: 0.78rem; }
+.footer-socials { display: flex; gap: 0.8rem; }
+.footer-socials a { width: 38px; height: 38px; border: 1px solid rgba(255,255,255,0.18); display: flex; align-items: center; justify-content: center; transition: background 0.3s, border-color 0.3s; }
+.footer-socials a:hover { background: var(--orange); border-color: var(--orange); }
+.footer-socials svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 1.5; color: #fff; }
+.footer-legal { display: flex; gap: 1.2rem; }
+.footer-legal a { color: rgba(255,255,255,0.5); text-decoration: none; transition: color 0.3s; }
+.footer-legal a:hover { color: var(--orange); }
+@media (max-width: 900px) { .footer-grid { grid-template-columns: 1fr 1fr; gap: 2rem; } }
+@media (max-width: 560px) { .footer-grid { grid-template-columns: 1fr; } .footer-bottom { flex-direction: column; text-align: center; } }
+
+/* Supplier hero */
+.supplier-hero { padding: 8rem clamp(1.5rem, 6vw, 6rem) 2.5rem; background: linear-gradient(180deg, var(--cream-1) 0%, var(--cream-2) 70%, #FFFFFF 100%); }
+.supplier-hero-inner { max-width: 1400px; margin: 0 auto; display: flex; align-items: center; gap: 3rem; }
+.supplier-hero-logo { display: flex; align-items: center; gap: 1.4rem; flex-shrink: 0; background: #fff; padding: 1.4rem 1.8rem; border-radius: 4px; box-shadow: 0 8px 24px rgba(0,0,0,0.05); }
+.supplier-hero-logo img.otto-logo { height: 56px; width: auto; }
+.supplier-hero-logo .x { color: var(--text-mute); font-family: var(--serif); font-size: 1.6rem; font-weight: 300; }
+.supplier-hero-logo img.nett-logo { height: 38px; width: auto; }
+.supplier-hero-text h1 { font-family: var(--serif); font-size: clamp(2.2rem, 5vw, 3.8rem); font-weight: 300; line-height: 1.05; letter-spacing: -0.015em; margin-bottom: 0.5rem; }
+.supplier-hero-text h1 em { color: var(--orange); font-style: italic; }
+.supplier-hero-text p { color: var(--text-soft); font-size: 1.02rem; max-width: 580px; }
+.supplier-hero-text .count { font-family: var(--serif); font-style: italic; color: var(--orange-deep); font-size: 1.05rem; margin-top: 0.6rem; }
+@media (max-width: 700px) {
+  .supplier-hero-inner { flex-direction: column; align-items: flex-start; gap: 1.5rem; }
+  .supplier-hero-logo { padding: 1rem 1.2rem; gap: 1rem; }
+  .supplier-hero-logo img.otto-logo { height: 44px; }
+  .supplier-hero-logo img.nett-logo { height: 28px; }
+}
+
+.controls { max-width: 1400px; margin: 0 auto; padding: 2rem clamp(1.5rem, 6vw, 6rem) 0; display: flex; gap: 1.5rem; align-items: center; flex-wrap: wrap; }
+.search-wrap { flex: 1; min-width: 280px; position: relative; }
+.search-wrap input { width: 100%; padding: 0.85rem 1.2rem 0.85rem 2.7rem; background: #fff; border: 1px solid rgba(0,0,0,0.1); font-family: var(--sans); font-size: 0.95rem; border-radius: 50px; transition: border-color 0.3s, box-shadow 0.3s; }
+.search-wrap input:focus { outline: none; border-color: var(--orange); box-shadow: 0 6px 25px rgba(255,136,0,0.12); }
+.search-wrap svg { position: absolute; left: 1rem; top: 50%; transform: translateY(-50%); width: 16px; height: 16px; color: var(--text-mute); stroke: currentColor; fill: none; stroke-width: 2; }
+.sort-wrap select { padding: 0.85rem 2.5rem 0.85rem 1.2rem; font-family: var(--sans); font-size: 0.9rem; border: 1px solid rgba(0,0,0,0.1); border-radius: 50px; background: #fff; cursor: pointer; appearance: none; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 24 24' fill='none' stroke='%238A8175' stroke-width='2' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 0.9rem center; background-size: 16px; }
+.sort-wrap select:focus { outline: none; border-color: var(--orange); }
+
+/* Layout: sidebar + content */
+.layout-wrap { max-width: 1400px; margin: 1.5rem auto 5rem; padding: 0 clamp(1.5rem, 6vw, 6rem); display: grid; grid-template-columns: 280px 1fr; gap: 2.5rem; align-items: start; }
+.sidebar { position: sticky; top: 160px; max-height: calc(100vh - 180px); overflow-y: auto; padding-right: 0.5rem; }
+.sidebar::-webkit-scrollbar { width: 6px; }
+.sidebar::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.15); border-radius: 3px; }
+.filter-group { border-bottom: 1px solid rgba(0,0,0,0.08); padding: 1rem 0; }
+.filter-group summary { font-family: var(--serif); font-size: 1.05rem; font-weight: 400; cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; user-select: none; }
+.filter-group summary::-webkit-details-marker { display: none; }
+.filter-group summary::after { content: '+'; color: var(--orange); font-size: 1.3rem; font-weight: 300; transition: transform 0.25s; }
+.filter-group[open] summary::after { content: '−'; }
+.filter-options { padding: 0.8rem 0 0.4rem; display: flex; flex-direction: column; gap: 0.45rem; }
+.filter-options.scroll { max-height: 240px; overflow-y: auto; padding-right: 0.4rem; }
+.filter-options.scroll::-webkit-scrollbar { width: 5px; }
+.filter-options.scroll::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.12); border-radius: 3px; }
+.filter-options label { display: flex; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: var(--text-soft); cursor: pointer; padding: 0.15rem 0; transition: color 0.2s; }
+.filter-options label:hover { color: var(--orange); }
+.filter-options input[type=checkbox] { accent-color: var(--orange); width: 14px; height: 14px; flex-shrink: 0; }
+.filter-name { flex: 1; }
+.filter-count { color: var(--text-mute); font-size: 0.75rem; font-variant-numeric: tabular-nums; }
+.reset-btn { width: 100%; margin-top: 1.2rem; padding: 0.7rem 1rem; border: 1px solid var(--orange); color: var(--orange); font-size: 0.78rem; letter-spacing: 0.15em; text-transform: uppercase; border-radius: 50px; transition: all 0.25s; }
+.reset-btn:hover { background: var(--orange); color: #fff; }
+
+.active-chips { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1rem; min-height: 0; }
+.active-chip { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.35rem 0.8rem; background: rgba(255,136,0,0.12); color: var(--orange-deep); font-size: 0.78rem; border-radius: 50px; border: 1px solid rgba(255,136,0,0.3); cursor: pointer; transition: background 0.2s; }
+.active-chip:hover { background: rgba(255,136,0,0.22); }
+.active-chip::after { content: '×'; font-size: 1.1rem; line-height: 1; }
+.results-count { font-family: var(--serif); font-style: italic; color: var(--text-mute); margin-bottom: 1rem; font-size: 0.95rem; }
+.results-count strong { color: var(--orange-deep); font-style: normal; font-weight: 500; }
+
+.color-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1.2rem; }
+.color-card { position: relative; display: flex; flex-direction: column; background: #fff; border: 1px solid rgba(0,0,0,0.06); border-radius: 4px; overflow: hidden; text-decoration: none; color: var(--text); transition: transform 0.3s var(--ease), box-shadow 0.3s, border-color 0.3s; }
+.color-card:hover { transform: translateY(-3px); box-shadow: 0 10px 30px rgba(0,0,0,0.12); border-color: rgba(255,136,0,0.3); }
+.color-swatch { aspect-ratio: 16/9; background: #FAFAF8; overflow: hidden; position: relative; }
+.color-swatch img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s var(--ease); }
+.color-card:hover .color-swatch img { transform: scale(1.05); }
+.color-info { padding: 0.9rem 0.95rem 1rem; }
+.color-name { font-family: var(--serif); font-size: 1rem; line-height: 1.25; font-weight: 400; margin-bottom: 0.35rem; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 2.5em; }
+.color-code { font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-mute); margin-bottom: 0.55rem; }
+.badges { display: flex; gap: 0.3rem; flex-wrap: wrap; }
+.badge { font-size: 0.65rem; letter-spacing: 0.06em; text-transform: uppercase; padding: 0.25rem 0.55rem; border-radius: 50px; font-weight: 500; }
+.badge-dark { background: var(--dark); color: #fff; }
+.badge-orange { background: var(--orange); color: #fff; }
+.badge-outline { border: 1px solid rgba(0,0,0,0.15); color: var(--text-soft); background: #fff; }
+mark { background: var(--orange); color: #fff; padding: 0 2px; border-radius: 2px; }
+
+.no-results { text-align: center; padding: 4rem 1rem; color: var(--text-mute); font-family: var(--serif); font-style: italic; font-size: 1.1rem; }
+.placeholder { text-align: center; padding: 6rem 1rem; color: var(--text-mute); }
+.placeholder p { font-family: var(--serif); font-style: italic; font-size: 1.2rem; margin-bottom: 1rem; }
+.placeholder .spinner { width: 32px; height: 32px; border: 2px solid rgba(0,0,0,0.1); border-top-color: var(--orange); border-radius: 50%; animation: spin 0.8s linear infinite; margin: 0 auto; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.pagination-wrap { margin: 2.5rem 0 0; display: flex; justify-content: center; align-items: center; gap: 0.4rem; flex-wrap: wrap; }
+.pag-btn { min-width: 40px; height: 40px; padding: 0 0.8rem; border: 1px solid rgba(0,0,0,0.12); background: #fff; color: var(--text); font-size: 0.88rem; border-radius: 50px; transition: all 0.25s; display: inline-flex; align-items: center; justify-content: center; gap: 0.4rem; }
+.pag-btn:hover:not(:disabled) { border-color: var(--orange); color: var(--orange); }
+.pag-btn.active { background: var(--dark); color: #fff; border-color: var(--dark); cursor: default; }
+.pag-btn:disabled { opacity: 0.35; cursor: not-allowed; }
+.pag-btn svg { width: 14px; height: 14px; stroke: currentColor; fill: none; stroke-width: 2; }
+.pag-info { font-size: 0.85rem; color: var(--text-mute); margin: 0 1rem; letter-spacing: 0.04em; }
+.pag-ellipsis { color: var(--text-mute); padding: 0 0.3rem; }
+
+@media (max-width: 980px) {
+  .layout-wrap { grid-template-columns: 1fr; }
+  .sidebar { position: relative; top: 0; max-height: none; }
+  .sidebar-toggle { display: inline-flex; }
+}
+@media (max-width: 700px) {
+  .color-grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 0.8rem; }
+}
+
+/* Loader */
+.loader { position: fixed; inset: 0; background: #FFF8E1; z-index: 9999; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.6rem; transition: opacity 0.6s ease, visibility 0.6s; }
+.loader.gone { opacity: 0; visibility: hidden; pointer-events: none; }
+.loader img { width: 110px; height: auto; opacity: 0.9; animation: loaderFade 1.4s ease-in-out infinite; }
+.loader-bar { width: 180px; height: 1px; background: rgba(0,0,0,0.1); overflow: hidden; position: relative; }
+.loader-bar::after { content: ''; position: absolute; inset: 0; background: #FF8800; transform: translateX(-100%); animation: loaderProgress 1.4s ease-in-out infinite; }
+@keyframes loaderFade { 0%,100% { opacity: 0.55; } 50% { opacity: 1; } }
+@keyframes loaderProgress { 0% { transform: translateX(-100%); } 50% { transform: translateX(0%); } 100% { transform: translateX(100%); } }
+</style>
+</head>
+<body class="has-topbar">
+<div class="loader" id="loader" aria-hidden="true"><img src="otto-logo-v4.png" alt=""><div class="loader-bar"></div></div>
+<div class="topbar">
+  <a href="tel:0765831614" class="topbar-phone"><span class="topbar-phone-label">Timișoara:</span> 0765 831 614</a>
+  <a href="tel:0730004094" class="topbar-phone"><span class="topbar-phone-label">Arad:</span> 0730 004 094</a>
+  <a href="catalog/index.html" class="topbar-search-btn">
+    <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+    Caută
+  </a>
+</div>
+
+<nav class="site-nav" id="mainNav">
+  <a href="index.html" class="nav-logo"><img src="otto-logo-v4.png" alt="OTTO" class="nav-logo-img"></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Acasă</a></li>
+    <li><a href="furnizori.html">Furnizori</a></li>
+    <li><a href="catalog/index.html">Catalog</a></li>
+    <li><a href="culori.html">Culori</a></li>
+    <li><a href="fronturi.html" class="active">Fronturi</a></li>
+    <li><a href="formular-cote.html">Formular cote</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="contact.html" class="nav-cta">Solicită ofertă</a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Meniu" aria-expanded="false"><span></span><span></span><span></span></button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <a href="index.html">Acasă</a>
+  <a href="furnizori.html">Furnizori</a>
+  <a href="catalog/index.html">Catalog</a>
+  <a href="culori.html">Culori</a>
+  <a href="fronturi.html" class="active">Fronturi</a>
+  <a href="formular-cote.html">Formular cote</a>
+  <a href="contact.html">Contact</a>
+  <a href="contact.html" class="mobile-menu-cta">Solicită ofertă</a>
+</div>
+
+<main>
+<section class="supplier-hero">
+  <div class="supplier-hero-inner">
+    <div class="supplier-hero-logo">
+      <img class="otto-logo" src="otto-logo-v4.png" alt="OTTO">
+      <span class="x">×</span>
+      <img class="nett-logo" src="images/nettfront-logo.svg" alt="NETT FRONT">
+    </div>
+    <div class="supplier-hero-text">
+      <h1>Fronturi <em>NETT FRONT</em></h1>
+      <p>Fronturi premium pentru mobilier de la partenerul nostru NETT FRONT</p>
+      <p class="count">11.302 fronturi disponibile</p>
+    </div>
+  </div>
+</section>
+
+<div class="breadcrumb">
+  <a href="index.html">Acasă</a> › <span style="color:var(--text);">Fronturi</span>
+</div>
+
+<div class="controls">
+  <div class="search-wrap">
+    <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+    <input type="search" id="searchInput" placeholder="Caută după nume, cod frezare sau nuanță...">
+  </div>
+  <div class="sort-wrap">
+    <select id="sortSelect" aria-label="Sortează">
+      <option value="default">Ordine implicită</option>
+      <option value="name-asc">Nume A-Z</option>
+      <option value="name-desc">Nume Z-A</option>
+      <option value="thick-asc">Grosime crescător</option>
+    </select>
+  </div>
+</div>
+
+<div class="layout-wrap">
+  <aside class="sidebar" id="sidebar">
+    
+  <details class="filter-group" open>
+    <summary>Categorie</summary>
+    <div class="filter-options">
+      <label><input type="checkbox" name="cat" value="1"> <span class="filter-name">UȘI MDF ÎNFOLIATE</span> <span class="filter-count">6.598</span></label><label><input type="checkbox" name="cat" value="2"> <span class="filter-name">UȘI MDF VOPSITE</span> <span class="filter-count">4.221</span></label><label><input type="checkbox" name="cat" value="8"> <span class="filter-name">UȘI MDF VOPSITE CU PULBERE ÎN CÂMP ELECTROSTATIC</span> <span class="filter-count">441</span></label><label><input type="checkbox" name="cat" value="9"> <span class="filter-name">LEMN MASIV NATUR</span> <span class="filter-count">42</span></label>
+    </div>
+  </details>
+  <details class="filter-group">
+    <summary>Range</summary>
+    <div class="filter-options">
+      <label><input type="checkbox" name="range" value="ultra mat"> <span class="filter-name">ultra mat</span> <span class="filter-count">5.103</span></label><label><input type="checkbox" name="range" value="mat"> <span class="filter-name">mat</span> <span class="filter-count">3.428</span></label><label><input type="checkbox" name="range" value="high gloss 3D"> <span class="filter-name">high gloss 3D</span> <span class="filter-count">768</span></label><label><input type="checkbox" name="range" value="ultra mat perlat"> <span class="filter-name">ultra mat perlat</span> <span class="filter-count">589</span></label><label><input type="checkbox" name="range" value="super mat"> <span class="filter-name">super mat</span> <span class="filter-count">574</span></label><label><input type="checkbox" name="range" value="electrostatic"> <span class="filter-name">electrostatic</span> <span class="filter-count">441</span></label><label><input type="checkbox" name="range" value="high gloss"> <span class="filter-name">high gloss</span> <span class="filter-count">246</span></label><label><input type="checkbox" name="range" value="antique"> <span class="filter-name">antique</span> <span class="filter-count">111</span></label><label><input type="checkbox" name="range" value="ulei natural"> <span class="filter-name">ulei natural</span> <span class="filter-count">42</span></label>
+    </div>
+  </details>
+  <details class="filter-group">
+    <summary>Nuanță</summary>
+    <div class="filter-options scroll">
+      <label><input type="checkbox" name="nuance" value="ALB FIBROS"> <span class="filter-name">ALB FIBROS</span> <span class="filter-count">99</span></label><label><input type="checkbox" name="nuance" value="ALB CRETĂ FIBROS"> <span class="filter-name">ALB CRETĂ FIBROS</span> <span class="filter-count">99</span></label><label><input type="checkbox" name="nuance" value="KASHMIR FIBROS"> <span class="filter-name">KASHMIR FIBROS</span> <span class="filter-count">99</span></label><label><input type="checkbox" name="nuance" value="DAKAR FIBROS"> <span class="filter-name">DAKAR FIBROS</span> <span class="filter-count">99</span></label><label><input type="checkbox" name="nuance" value="GRI PIATRĂ FIBROS"> <span class="filter-name">GRI PIATRĂ FIBROS</span> <span class="filter-count">99</span></label><label><input type="checkbox" name="nuance" value="GRAFIT FIBROS"> <span class="filter-name">GRAFIT FIBROS</span> <span class="filter-count">99</span></label><label><input type="checkbox" name="nuance" value="ALB STRUCTO"> <span class="filter-name">ALB STRUCTO</span> <span class="filter-count">99</span></label><label><input type="checkbox" name="nuance" value="MAGNOLIA STRUCTO"> <span class="filter-name">MAGNOLIA STRUCTO</span> <span class="filter-count">99</span></label><label><input type="checkbox" name="nuance" value="NEGRU STRUCTO"> <span class="filter-name">NEGRU STRUCTO</span> <span class="filter-count">99</span></label><label><input type="checkbox" name="nuance" value="TRANDAFIR ANTIC ULTRA MAT PERLAT"> <span class="filter-name">TRANDAFIR ANTIC ULTRA MAT PERLAT</span> <span class="filter-count">96</span></label><label><input type="checkbox" name="nuance" value="VERDE LABRADOR ULTRA MAT PERLAT"> <span class="filter-name">VERDE LABRADOR ULTRA MAT PERLAT</span> <span class="filter-count">96</span></label><label><input type="checkbox" name="nuance" value="ALB ALPIN ULTRA MAT"> <span class="filter-name">ALB ALPIN ULTRA MAT</span> <span class="filter-count">96</span></label><label><input type="checkbox" name="nuance" value="GRI ALB ULTRA MAT"> <span class="filter-name">GRI ALB ULTRA MAT</span> <span class="filter-count">96</span></label><label><input type="checkbox" name="nuance" value="GRI DESCHIS ULTRA MAT"> <span class="filter-name">GRI DESCHIS ULTRA MAT</span> <span class="filter-count">96</span></label><label><input type="checkbox" name="nuance" value="GRI METAL ULTRA MAT"> <span class="filter-name">GRI METAL ULTRA MAT</span> <span class="filter-count">96</span></label><label><input type="checkbox" name="nuance" value="GRI ARCTIC ULTRA MAT"> <span class="filter-name">GRI ARCTIC ULTRA MAT</span> <span class="filter-count">96</span></label><label><input type="checkbox" name="nuance" value="GRI ONIX ULTRA MAT"> <span class="filter-name">GRI ONIX ULTRA MAT</span> <span class="filter-count">96</span></label><label><input type="checkbox" name="nuance" value="GRAFIT ULTRA MAT"> <span class="filter-name">GRAFIT ULTRA MAT</span> <span class="filter-count">96</span></label><label><input type="checkbox" name="nuance" value="MAGNOLIA ULTRA MAT"> <span class="filter-name">MAGNOLIA ULTRA MAT</span> <span class="filter-count">96</span></label><label><input type="checkbox" name="nuance" value="BEJ NISIP ULTRA MAT"> <span class="filter-name">BEJ NISIP ULTRA MAT</span> <span class="filter-count">96</span></label><label><input type="checkbox" name="nuance" value="GRI PIATRĂ ULTRA MAT"> <span class="filter-name">GRI PIATRĂ ULTRA MAT</span> <span class="filter-count">96</span></label><label><input type="checkbox" name="nuance" value="KASHMIR ULTRA MAT"> <span class="filter-name">KASHMIR ULTRA MAT</span> <span class="filter-count">96</span></label><label><input type="checkbox" name="nuance" value="VERNIL ULTRA MAT"> <span class="filter-name">VERNIL ULTRA MAT</span> <span class="filter-count">96</span></label><label><input type="checkbox" name="nuance" value="DENIM ULTRA MAT"> <span class="filter-name">DENIM ULTRA MAT</span> <span class="filter-count">96</span></label><label><input type="checkbox" name="nuance" value="VERDE STUF ULTRA MAT"> <span class="filter-name">VERDE STUF ULTRA MAT</span> <span class="filter-count">96</span></label><label><input type="checkbox" name="nuance" value="ALBASTRU PARISIAN ULTRA MAT"> <span class="filter-name">ALBASTRU PARISIAN ULTRA MAT</span> <span class="filter-count">96</span></label><label><input type="checkbox" name="nuance" value="ALB CRISTAL HG 3D"> <span class="filter-name">ALB CRISTAL HG 3D</span> <span class="filter-count">96</span></label><label><input type="checkbox" name="nuance" value="CREM FILDEȘ HG 3D"> <span class="filter-name">CREM FILDEȘ HG 3D</span> <span class="filter-count">96</span></label><label><input type="checkbox" name="nuance" value="CREM HG 3D"> <span class="filter-name">CREM HG 3D</span> <span class="filter-count">96</span></label><label><input type="checkbox" name="nuance" value="BEJ SAFARI HG 3D"> <span class="filter-name">BEJ SAFARI HG 3D</span> <span class="filter-count">96</span></label><label><input type="checkbox" name="nuance" value="CAPPUCCINO HG 3D"> <span class="filter-name">CAPPUCCINO HG 3D</span> <span class="filter-count">96</span></label><label><input type="checkbox" name="nuance" value="NEGRU HG 3D"> <span class="filter-name">NEGRU HG 3D</span> <span class="filter-count">96</span></label><label><input type="checkbox" name="nuance" value="ROȘU FERRARI HG 3D"> <span class="filter-name">ROȘU FERRARI HG 3D</span> <span class="filter-count">96</span></label><label><input type="checkbox" name="nuance" value="BORDO HG 3D"> <span class="filter-name">BORDO HG 3D</span> <span class="filter-count">96</span></label><label><input type="checkbox" name="nuance" value="ALB ARGINTIU PERLAT"> <span class="filter-name">ALB ARGINTIU PERLAT</span> <span class="filter-count">96</span></label><label><input type="checkbox" name="nuance" value="ALB ULTRA MAT"> <span class="filter-name">ALB ULTRA MAT</span> <span class="filter-count">95</span></label><label><input type="checkbox" name="nuance" value="ALB TITAN"> <span class="filter-name">ALB TITAN</span> <span class="filter-count">95</span></label><label><input type="checkbox" name="nuance" value="PORȚELAN"> <span class="filter-name">PORȚELAN</span> <span class="filter-count">95</span></label><label><input type="checkbox" name="nuance" value="UNI BEJ"> <span class="filter-name">UNI BEJ</span> <span class="filter-count">95</span></label><label><input type="checkbox" name="nuance" value="KASHMIR"> <span class="filter-name">KASHMIR</span> <span class="filter-count">95</span></label><label><input type="checkbox" name="nuance" value="GRI PIATRĂ"> <span class="filter-name">GRI PIATRĂ</span> <span class="filter-count">95</span></label><label><input type="checkbox" name="nuance" value="SATIN ALB"> <span class="filter-name">SATIN ALB</span> <span class="filter-count">95</span></label><label><input type="checkbox" name="nuance" value="SATIN GRI"> <span class="filter-name">SATIN GRI</span> <span class="filter-count">95</span></label><label><input type="checkbox" name="nuance" value="GRI DIAMANT"> <span class="filter-name">GRI DIAMANT</span> <span class="filter-count">95</span></label><label><input type="checkbox" name="nuance" value="LARICE ALB"> <span class="filter-name">LARICE ALB</span> <span class="filter-count">94</span></label><label><input type="checkbox" name="nuance" value="ULM ALBIT"> <span class="filter-name">ULM ALBIT</span> <span class="filter-count">94</span></label><label><input type="checkbox" name="nuance" value="STEJAR SANTANA NATUR"> <span class="filter-name">STEJAR SANTANA NATUR</span> <span class="filter-count">94</span></label><label><input type="checkbox" name="nuance" value="NUC COLUMBIA"> <span class="filter-name">NUC COLUMBIA</span> <span class="filter-count">89</span></label><label><input type="checkbox" name="nuance" value="NETT 0100 ALB ALPIN ULTRA MAT"> <span class="filter-name">NETT 0100 ALB ALPIN ULTRA MAT</span> <span class="filter-count">84</span></label><label><input type="checkbox" name="nuance" value="NETT 0200 BEJ CREM ULTRA MAT"> <span class="filter-name">NETT 0200 BEJ CREM ULTRA MAT</span> <span class="filter-count">84</span></label>
+    </div>
+  </details>
+  <details class="filter-group">
+    <summary>Stil</summary>
+    <div class="filter-options">
+      <label><input type="checkbox" name="style" value="ETNIC"> <span class="filter-name">ETNIC</span> <span class="filter-count">2.447</span></label><label><input type="checkbox" name="style" value="CONTEMPORAN"> <span class="filter-name">CONTEMPORAN</span> <span class="filter-count">2.194</span></label><label><input type="checkbox" name="style" value="MODERN"> <span class="filter-name">MODERN</span> <span class="filter-count">1.442</span></label><label><input type="checkbox" name="style" value="CLASIC"> <span class="filter-name">CLASIC</span> <span class="filter-count">777</span></label><label><input type="checkbox" name="style" value="TRANZIȚIONAL"> <span class="filter-name">TRANZIȚIONAL</span> <span class="filter-count">363</span></label>
+    </div>
+  </details>
+  <details class="filter-group">
+    <summary>Grosime</summary>
+    <div class="filter-options">
+      <label><input type="checkbox" name="thick" value="18 mm"> <span class="filter-name">18 mm</span> <span class="filter-count">8.518</span></label><label><input type="checkbox" name="thick" value="22 mm"> <span class="filter-name">22 mm</span> <span class="filter-count">2.301</span></label><label><input type="checkbox" name="thick" value="19 mm"> <span class="filter-name">19 mm</span> <span class="filter-count">441</span></label><label><input type="checkbox" name="thick" value="20 mm"> <span class="filter-name">20 mm</span> <span class="filter-count">42</span></label>
+    </div>
+  </details>
+  <details class="filter-group">
+    <summary>Frezare</summary>
+    <div class="filter-options scroll">
+      <label><input type="checkbox" name="mill" value="A"> <span class="filter-name">A</span> <span class="filter-count">9.762</span></label><label><input type="checkbox" name="mill" value="CANT"> <span class="filter-name">CANT</span> <span class="filter-count">1.540</span></label>
+    </div>
+  </details>
+    <button class="reset-btn" id="resetBtn">Resetează filtrele</button>
+  </aside>
+
+  <div class="content">
+    <div class="active-chips" id="activeChips"></div>
+    <div class="results-count"><strong id="resultsCount">11.302</strong> rezultate</div>
+    <div class="color-grid" id="grid">
+      <div class="placeholder" id="placeholder">
+        <div class="spinner"></div>
+        <p>Se încarcă fronturile...</p>
+      </div>
+    </div>
+    <div class="pagination-wrap" id="pagWrap"></div>
+  </div>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <img src="otto-logo-v4.png" alt="OTTO">
+      <p>SC OTTO SRL — Furnizor de materiale și accesorii premium pentru mobilier. 20 de ani de experiență, trei sedii regionale, 16 furnizori parteneri.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Companie</h4>
+      <a href="index.html">Acasă</a>
+      <a href="furnizori.html">Furnizori</a>
+      <a href="catalog/index.html">Catalog produse</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="footer-col">
+      <h4>Servicii</h4>
+      <a href="furnizori.html">Materiale</a>
+      <a href="catalog/index.html">Accesorii</a>
+      <a href="formular-cote.html">Debitare PAL/MDF</a>
+      <a href="contact.html">Consultanță</a>
+    </div>
+    <div class="footer-col">
+      <h4>Locații</h4>
+      <a href="tel:0765831614">Timișoara · 0765 831 614</a>
+      <a href="tel:0730004094">Arad · 0730 004 094</a>
+      <a href="mailto:otto.comenzi@gmail.com">otto.comenzi@gmail.com</a>
+      <a href="contact.html">Adrese complete</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div>© 2026 SC OTTO SRL · Excelența Mobilierului · CUI 18784768 · J35/2002/2006</div>
+    <div class="footer-socials">
+      <a href="https://www.facebook.com/scottosrl/" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+      <a href="https://www.instagram.com/ottosrltimisoara/" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+    </div>
+    <div class="footer-legal">
+      <a href="confidentialitate.html">Confidențialitate</a>
+      <a href="termeni.html">Termeni</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  'use strict';
+  var nav = document.getElementById('mainNav');
+  if (nav) { var onScroll = function(){ nav.classList.toggle('scrolled', window.scrollY > 30); }; onScroll(); window.addEventListener('scroll', onScroll, { passive: true }); }
+  var toggle = document.getElementById('menuToggle'), menu = document.getElementById('mobileMenu');
+  if (toggle && menu) {
+    toggle.addEventListener('click', function(){ var open = menu.classList.toggle('active'); toggle.classList.toggle('active'); document.body.style.overflow = open ? 'hidden' : ''; });
+    menu.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ menu.classList.remove('active'); toggle.classList.remove('active'); document.body.style.overflow = ''; }); });
+  }
+  var loader = document.getElementById('loader');
+  if (loader) {
+    var hide = function(){ loader.classList.add('gone'); setTimeout(function(){ loader.remove(); }, 700); };
+    if (document.readyState === 'complete') hide();
+    else window.addEventListener('load', function(){ setTimeout(hide, 250); });
+    setTimeout(hide, 3500);
+  }
+})();
+</script>
+
+<script>
+// === CATALOG LOGIC ===
+(function(){
+  var PER_PAGE = 24;
+  var TOTAL = 11302;
+  var dataByCategory = {}; // cat_id -> array of products
+  var allLoaded = false;
+  var allProducts = [];
+  var filters = { cat: new Set(), range: new Set(), nuance: new Set(), style: new Set(), thick: new Set(), mill: new Set() };
+  var search = '';
+  var sort = 'default';
+  var page = 1;
+  var inflight = {};
+
+  var grid = document.getElementById('grid');
+  var pagWrap = document.getElementById('pagWrap');
+  var placeholder = document.getElementById('placeholder');
+  var activeChips = document.getElementById('activeChips');
+  var resultsCount = document.getElementById('resultsCount');
+  var searchInput = document.getElementById('searchInput');
+  var sortSelect = document.getElementById('sortSelect');
+  var resetBtn = document.getElementById('resetBtn');
+  var sidebar = document.getElementById('sidebar');
+
+  function loadCategory(catId) {
+    if (dataByCategory[catId]) return Promise.resolve(dataByCategory[catId]);
+    if (inflight[catId]) return inflight[catId];
+    // Check if data already preloaded via script tag
+    if (window.NETT_FRONT_DATA && window.NETT_FRONT_DATA[catId]) {
+      dataByCategory[catId] = window.NETT_FRONT_DATA[catId];
+      return Promise.resolve(dataByCategory[catId]);
+    }
+    inflight[catId] = new Promise(function(resolve){
+      // Use <script> tag for file:// compatibility (fetch is blocked under file://)
+      var s = document.createElement('script');
+      s.src = 'fronturi-data/cat-' + catId + '.js';
+      s.onload = function(){
+        var data = (window.NETT_FRONT_DATA && window.NETT_FRONT_DATA[catId]) || [];
+        dataByCategory[catId] = data; delete inflight[catId]; resolve(data);
+      };
+      s.onerror = function(){
+        console.error('cat ' + catId + ' load failed');
+        dataByCategory[catId] = []; delete inflight[catId]; resolve([]);
+      };
+      document.head.appendChild(s);
+    });
+    return inflight[catId];
+  }
+
+  function loadAllCategories() {
+    if (allLoaded) return Promise.resolve(allProducts);
+    var promises = [];
+    for (var i = 1; i <= 9; i++) promises.push(loadCategory(i));
+    return Promise.all(promises).then(function(){
+      allProducts = [];
+      for (var i = 1; i <= 9; i++) if (dataByCategory[i]) allProducts = allProducts.concat(dataByCategory[i]);
+      allLoaded = true;
+      return allProducts;
+    });
+  }
+
+  function getWorkingSet() {
+    if (filters.cat.size > 0) {
+      var arr = [];
+      filters.cat.forEach(function(c){ if (dataByCategory[c]) arr = arr.concat(dataByCategory[c]); });
+      return arr;
+    }
+    return allProducts;
+  }
+
+  function applyFilters(arr) {
+    var q = search.trim().toLowerCase();
+    return arr.filter(function(p){
+      if (filters.range.size && !filters.range.has(p.range)) return false;
+      if (filters.nuance.size && !filters.nuance.has(p.nuance)) return false;
+      if (filters.thick.size && !filters.thick.has(p.thickness)) return false;
+      if (filters.mill.size) {
+        var prefix = (p.milling || '').match(/^([A-Z]+)/);
+        if (!prefix || !filters.mill.has(prefix[1])) return false;
+      }
+      if (filters.style.size) {
+        var hit = false;
+        if (Array.isArray(p.styleCategories)) {
+          for (var i=0;i<p.styleCategories.length;i++){
+            var nm = typeof p.styleCategories[i] === 'string' ? p.styleCategories[i] : p.styleCategories[i]?.name;
+            if (nm && filters.style.has(nm)) { hit = true; break; }
+          }
+        }
+        if (!hit) return false;
+      }
+      if (q) {
+        var hay = (p.name + ' ' + (p.milling || '') + ' ' + (p.nuance || '') + ' ' + (p.range || '')).toLowerCase();
+        if (hay.indexOf(q) < 0) return false;
+      }
+      return true;
+    });
+  }
+
+  function applySort(arr) {
+    if (sort === 'default') return arr;
+    var copy = arr.slice();
+    if (sort === 'name-asc') copy.sort(function(a,b){ return a.name.localeCompare(b.name, 'ro'); });
+    else if (sort === 'name-desc') copy.sort(function(a,b){ return b.name.localeCompare(a.name, 'ro'); });
+    else if (sort === 'thick-asc') copy.sort(function(a,b){
+      var na = parseFloat((a.thickness || '0').replace(/[^0-9.]/g,'')) || 0;
+      var nb = parseFloat((b.thickness || '0').replace(/[^0-9.]/g,'')) || 0;
+      return na - nb;
+    });
+    return copy;
+  }
+
+  function highlight(text, q) {
+    if (!q) return escapeHtml(text);
+    var qLow = q.toLowerCase(); var t = String(text); var tLow = t.toLowerCase();
+    var idx = tLow.indexOf(qLow); if (idx < 0) return escapeHtml(t);
+    return escapeHtml(t.slice(0, idx)) + '<mark>' + escapeHtml(t.slice(idx, idx + q.length)) + '</mark>' + escapeHtml(t.slice(idx + q.length));
+  }
+  function escapeHtml(s) { return String(s).replace(/[&<>"]/g, function(c){ return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]; }); }
+
+  function renderCard(p, q) {
+    var img = (p.imageMain && p.imageMain[0]) ? 'fronturi-imagini/' + p.id + '/1920x1080.jpg' : '';
+    var badges = [];
+    if (p.category?.name) badges.push('<span class="badge badge-dark">' + escapeHtml(p.category.name) + '</span>');
+    if (p.range) badges.push('<span class="badge badge-outline">' + escapeHtml(p.range) + '</span>');
+    if (p.thickness) badges.push('<span class="badge badge-outline">' + escapeHtml(p.thickness) + '</span>');
+    if (p.newMilling) badges.push('<span class="badge badge-orange">NOU</span>');
+    if (p.trend) badges.push('<span class="badge badge-dark">TREND</span>');
+    return '<a href="fronturi-detalii/' + encodeURIComponent(p.slug) + '.html" class="color-card">' +
+      '<div class="color-swatch">' + (img ? '<img src="' + img + '" loading="lazy" decoding="async" alt="' + escapeHtml(p.name) + '" onerror="this.style.display=\'none\'">' : '') + '</div>' +
+      '<div class="color-info">' +
+        '<div class="color-name">' + highlight(p.name, q) + '</div>' +
+        '<div class="color-code">' + escapeHtml(p.milling || '') + (p.thickness ? ' · ' + escapeHtml(p.thickness) : '') + '</div>' +
+        '<div class="badges">' + badges.join('') + '</div>' +
+      '</div></a>';
+  }
+
+  function render() {
+    updateChips();
+    // Always load and show all products by default (no placeholder gate)
+    var needPromise;
+    if (filters.cat.size > 0 && !anyFilterNeedsAll()) {
+      var missing = [];
+      filters.cat.forEach(function(c){ if (!dataByCategory[c]) missing.push(loadCategory(c)); });
+      needPromise = Promise.all(missing);
+    } else {
+      needPromise = loadAllCategories();
+    }
+    needPromise.then(function(){
+      if (placeholder) placeholder.style.display = 'none';
+      var working = getWorkingSet();
+      var filtered = applyFilters(working);
+      var sorted = applySort(filtered);
+
+      resultsCount.textContent = sorted.length.toLocaleString('ro-RO');
+      var totalPages = Math.max(1, Math.ceil(sorted.length / PER_PAGE));
+      if (page > totalPages) page = totalPages;
+      var start = (page - 1) * PER_PAGE;
+      var slice = sorted.slice(start, start + PER_PAGE);
+
+      // Clear existing cards and any no-results message
+      grid.querySelectorAll('.color-card, .no-results').forEach(function(n){ n.remove(); });
+      if (sorted.length === 0) {
+        var nr = document.createElement('div'); nr.className = 'no-results'; nr.textContent = 'Niciun front nu corespunde filtrelor selectate.';
+        grid.appendChild(nr);
+      } else {
+        grid.insertAdjacentHTML('beforeend', slice.map(function(p){ return renderCard(p, search.trim()); }).join(''));
+      }
+      renderPagination(sorted.length, totalPages);
+      updateURL();
+    });
+  }
+
+  function anyFilterNeedsAll() {
+    // Style filter affects all products (since style data is per-product, not per-category)
+    return filters.style.size > 0 || search.trim().length > 0;
+  }
+
+  function renderPagination(total, totalPages) {
+    if (totalPages <= 1) { pagWrap.innerHTML = ''; return; }
+    var html = '';
+    html += '<button class="pag-btn" data-act="prev"' + (page === 1 ? ' disabled' : '') + ' aria-label="Pagina anterioară"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg></button>';
+    html += '<span class="pag-info">Pagina <strong style="color:var(--text);font-weight:500;">' + page + '</strong> din ' + totalPages + ' · ' + total.toLocaleString('ro-RO') + ' fronturi</span>';
+    var pages = []; var add = function(n){ if (pages.indexOf(n) < 0 && n >= 1 && n <= totalPages) pages.push(n); };
+    add(1); add(2); add(page - 1); add(page); add(page + 1); add(totalPages - 1); add(totalPages);
+    pages.sort(function(a,b){ return a - b; });
+    var last = 0;
+    pages.forEach(function(n){
+      if (n - last > 1) html += '<span class="pag-ellipsis">…</span>';
+      html += '<button class="pag-btn' + (n === page ? ' active' : '') + '" data-page="' + n + '">' + n + '</button>';
+      last = n;
+    });
+    html += '<button class="pag-btn" data-act="next"' + (page === totalPages ? ' disabled' : '') + ' aria-label="Pagina următoare"><svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg></button>';
+    pagWrap.innerHTML = html;
+    pagWrap.querySelectorAll('.pag-btn').forEach(function(b){
+      b.addEventListener('click', function(){
+        if (b.disabled || b.classList.contains('active')) return;
+        if (b.dataset.act === 'prev') page--;
+        else if (b.dataset.act === 'next') page++;
+        else page = parseInt(b.dataset.page, 10);
+        render();
+        window.scrollTo({ top: document.querySelector('.layout-wrap').offsetTop - 100, behavior: 'smooth' });
+      });
+    });
+  }
+
+  function updateChips() {
+    var html = '';
+    var ranges = filters.range, nuances = filters.nuance, styles = filters.style, thicks = filters.thick, mills = filters.mill, cats = filters.cat;
+    cats.forEach(function(c){
+      var name = (sidebar.querySelector('input[name="cat"][value="' + c + '"]')?.parentNode.querySelector('.filter-name')?.textContent || c);
+      html += '<button class="active-chip" data-type="cat" data-value="' + c + '">' + escapeHtml(name) + '</button>';
+    });
+    ranges.forEach(function(v){ html += '<button class="active-chip" data-type="range" data-value="' + escapeHtml(v) + '">Range: ' + escapeHtml(v) + '</button>'; });
+    nuances.forEach(function(v){ html += '<button class="active-chip" data-type="nuance" data-value="' + escapeHtml(v) + '">Nuanță: ' + escapeHtml(v) + '</button>'; });
+    styles.forEach(function(v){ html += '<button class="active-chip" data-type="style" data-value="' + escapeHtml(v) + '">Stil: ' + escapeHtml(v) + '</button>'; });
+    thicks.forEach(function(v){ html += '<button class="active-chip" data-type="thick" data-value="' + escapeHtml(v) + '">' + escapeHtml(v) + '</button>'; });
+    mills.forEach(function(v){ html += '<button class="active-chip" data-type="mill" data-value="' + escapeHtml(v) + '">Frezare: ' + escapeHtml(v) + '</button>'; });
+    if (search.trim()) html += '<button class="active-chip" data-type="search">Căutare: ' + escapeHtml(search) + '</button>';
+    activeChips.innerHTML = html;
+    activeChips.querySelectorAll('.active-chip').forEach(function(b){
+      b.addEventListener('click', function(){
+        var t = b.dataset.type, v = b.dataset.value;
+        if (t === 'search') { search = ''; searchInput.value = ''; }
+        else {
+          filters[t].delete(t === 'cat' ? parseInt(v, 10) : v);
+          var cb = sidebar.querySelector('input[name="' + t + '"][value="' + v + '"]');
+          if (cb) cb.checked = false;
+        }
+        page = 1; render();
+      });
+    });
+  }
+
+  function updateURL() {
+    var p = new URLSearchParams();
+    if (page > 1) p.set('page', page);
+    if (filters.cat.size) p.set('cat', Array.from(filters.cat).join(','));
+    if (filters.range.size) p.set('range', Array.from(filters.range).join(','));
+    if (filters.nuance.size) p.set('nuance', Array.from(filters.nuance).join(','));
+    if (filters.style.size) p.set('style', Array.from(filters.style).join(','));
+    if (filters.thick.size) p.set('thick', Array.from(filters.thick).join(','));
+    if (filters.mill.size) p.set('mill', Array.from(filters.mill).join(','));
+    if (search.trim()) p.set('search', search.trim());
+    if (sort !== 'default') p.set('sort', sort);
+    var qs = p.toString();
+    try { history.replaceState(null, '', qs ? '?' + qs : location.pathname); }
+    catch (e) { /* file:// blocks replaceState — ignore */ }
+  }
+
+  function readURL() {
+    var p = new URLSearchParams(location.search);
+    if (p.has('cat')) p.get('cat').split(',').forEach(function(v){ var n = parseInt(v, 10); if (!isNaN(n)) filters.cat.add(n); });
+    ['range','nuance','style','thick','mill'].forEach(function(k){
+      if (p.has(k)) p.get(k).split(',').forEach(function(v){ if (v) filters[k].add(v); });
+    });
+    if (p.has('search')) { search = p.get('search'); searchInput.value = search; }
+    if (p.has('sort')) { sort = p.get('sort'); sortSelect.value = sort; }
+    if (p.has('page')) page = Math.max(1, parseInt(p.get('page'), 10) || 1);
+
+    // Check sidebar boxes
+    filters.cat.forEach(function(c){ var cb = sidebar.querySelector('input[name="cat"][value="' + c + '"]'); if (cb) cb.checked = true; });
+    ['range','nuance','style','thick','mill'].forEach(function(k){
+      filters[k].forEach(function(v){ var cb = sidebar.querySelector('input[name="' + k + '"][value="' + v.replace(/"/g,'\"') + '"]'); if (cb) cb.checked = true; });
+    });
+  }
+
+  // Bind filter checkboxes
+  sidebar.addEventListener('change', function(e){
+    var t = e.target; if (t.tagName !== 'INPUT') return;
+    var n = t.name, v = t.value;
+    var set = filters[n];
+    if (!set) return;
+    var key = n === 'cat' ? parseInt(v, 10) : v;
+    if (t.checked) set.add(key); else set.delete(key);
+    page = 1; render();
+  });
+  resetBtn.addEventListener('click', function(){
+    Object.keys(filters).forEach(function(k){ filters[k].clear(); });
+    sidebar.querySelectorAll('input[type=checkbox]').forEach(function(cb){ cb.checked = false; });
+    search = ''; searchInput.value = '';
+    sort = 'default'; sortSelect.value = 'default';
+    page = 1; render();
+  });
+  var dt;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(dt);
+    dt = setTimeout(function(){ search = searchInput.value; page = 1; render(); }, 200);
+  });
+  sortSelect.addEventListener('change', function(){ sort = sortSelect.value; page = 1; render(); });
+
+  readURL();
+  render();
+})();
+</script>
+</body>
+</html>

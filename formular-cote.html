@@ -1,0 +1,1423 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="64x64" href="favicon-64.png">
+<link rel="icon" type="image/png" sizes="128x128" href="favicon-128.png">
+<link rel="apple-touch-icon" href="favicon-128.png">
+<link rel="shortcut icon" href="favicon.png">
+<title>Formular Cote — OTTO</title>
+<meta name="description" content="Completează formularul de cote pentru a primi rapid o ofertă personalizată pentru proiectul tău de mobilier. Răspuns garantat în 24h.">
+<meta name="keywords" content="mobilier, accesorii mobilier, feronerie, balamale, mânere, butoni, glisiere, sisteme box, Blum, Häfele, Egger, OTTO Timișoara, OTTO Arad">
+<meta name="author" content="SC OTTO SRL">
+<meta name="robots" content="index, follow">
+<meta name="language" content="Romanian">
+<meta name="geo.region" content="RO-TM">
+<meta name="geo.placename" content="Timișoara">
+<link rel="canonical" href="https://otto.info.ro/formular-cote.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:site_name" content="OTTO Mobilier">
+<meta property="og:title" content="Formular Cote și Solicitare Ofertă — OTTO Mobilier">
+<meta property="og:description" content="Completează formularul de cote pentru a primi rapid o ofertă personalizată pentru proiectul tău de mobilier. Răspuns garantat în 24h.">
+<meta property="og:url" content="https://otto.info.ro/formular-cote.html">
+<meta property="og:image" content="https://otto.info.ro/og-images/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Formular Cote și Solicitare Ofertă — OTTO Mobilier">
+<meta name="twitter:description" content="Completează formularul de cote pentru a primi rapid o ofertă personalizată pentru proiectul tău de mobilier. Răspuns garantat în 24h.">
+<meta name="twitter:image" content="https://otto.info.ro/og-images/og-default.png">
+<meta name="theme-color" content="#FF8800">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "SC OTTO SRL", "alternateName": "OTTO Mobilier", "url": "https://otto.info.ro", "logo": "https://otto.info.ro/otto-logo-v4.png", "foundingDate": "2006", "vatID": "RO18784768", "description": "Furnizor de accesorii pentru mobilier — feronerie, balamale, glisiere, mânere, sisteme box. Parteneri: Blum, Häfele, Egger, Kronospan, Kastamonu și alți 11 producători de prestigiu.", "address": [{"@type": "PostalAddress", "streetAddress": "Str. Aristide Demetriade 1-5", "addressLocality": "Timișoara", "addressRegion": "Timiș", "addressCountry": "RO"}, {"@type": "PostalAddress", "streetAddress": "Str. Poetului 1/C", "addressLocality": "Arad", "addressRegion": "Arad", "addressCountry": "RO"}], "contactPoint": [{"@type": "ContactPoint", "telephone": "+40726887142", "contactType": "sales", "areaServed": "RO", "availableLanguage": ["Romanian"]}], "sameAs": []}</script>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --orange: #FF8800;
+    --orange-light: #FFA033;
+    --orange-pale: #FFF2DD;
+    --orange-deep: #E67500;
+    --dark: #1A1A1A;
+    --cream-1: #ffffff;     /* Vanilla cream — lightest bg */
+    --cream-2: #F8F8F6;     /* Mid cream — sections bg */
+    --cream-3: #EEEEEC;     /* Sand beige — borders */
+    --gray-1: #ffffff;      /* Alias for cream-1 (backward compat) */
+    --gray-2: #F8F8F6;      /* Alias for cream-2 */
+    --gray-3: #EEEEEC;      /* Alias for cream-3 */
+    --text: #111111;        /* Warm dark brown (instead of pure black) */
+    --text-soft: #444444;   /* Warm soft brown */
+    --text-mute: #888888;   /* Warm mute */
+    --serif: 'Cormorant Garamond', Georgia, serif;
+    --sans: 'DM Sans', system-ui, sans-serif;
+  }
+  html { scroll-behavior: smooth; }
+  body { font-family: var(--sans); background: #ffffff;
+    color: var(--text);
+    overflow-x: hidden;
+    line-height: 1.6;
+  }
+  ::-webkit-scrollbar { width: 4px; }
+  ::-webkit-scrollbar-track { background: #f5f5f5; }
+  ::-webkit-scrollbar-thumb { background: var(--orange); border-radius: 2px; }
+
+  /* NAV */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 1.2rem 4rem;
+    background: transparenttransparenttransparent;
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255,136,0,0.18);
+  }
+  .nav-logo { text-decoration: none; display: flex; align-items: center; }
+  .nav-logo-img {
+    height: 75px;
+    width: auto;
+    object-fit: contain;
+    transition: height 0.3s;
+  }
+  .nav-links { display: flex; gap: 2.2rem; list-style: none; }
+  .nav-links a {
+    font-size: 0.85rem; letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--text-soft); text-decoration: none;
+    transition: color 0.3s; position: relative;
+  }
+  .nav-links a::after {
+    content: ''; position: absolute; bottom: -5px; left: 0; width: 0; height: 1.5px;
+    background: var(--orange); transition: width 0.35s;
+  }
+  .nav-links a:hover, .nav-links a.active { color: var(--orange); }
+  .nav-links a:hover::after, .nav-links a.active::after { width: 100%; }
+  .nav-cta {
+    font-size: 0.78rem; letter-spacing: 0.2em; text-transform: uppercase;
+    color: #ffffff; background: var(--orange);
+    padding: 0.75rem 1.8rem; text-decoration: none;
+    transition: background 0.3s, transform 0.2s;
+  }
+  .nav-cta:hover { background: var(--orange-deep); transform: translateY(-1px); }
+
+  /* HERO */
+  .page-hero {
+    padding: 10rem 4rem 5rem;
+    text-align: center;
+    background: linear-gradient(160deg, #fafaf8 0%, #ffffff 60%);
+    position: relative;
+    overflow: hidden;
+  }
+  .page-hero::before {
+    content: ''; position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(255,136,0,0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,136,0,0.06) 1px, transparent 1px);
+    background-size: 80px 80px;
+    mask-image: radial-gradient(ellipse 80% 80% at center, black 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .page-hero-content { position: relative; z-index: 1; max-width: 800px; margin: 0 auto; }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 0.9rem;
+    font-size: 0.78rem; letter-spacing: 0.4em;
+    text-transform: uppercase;
+    color: var(--orange);
+    margin-bottom: 1.5rem;
+  }
+  .eyebrow::before, .eyebrow::after {
+    content: ''; width: 35px; height: 1px;
+    background: var(--orange); opacity: 0.5;
+  }
+  .page-hero h1 {
+    font-family: var(--serif);
+    font-size: clamp(3.2rem, 7vw, 5.5rem);
+    font-weight: 300; line-height: 1.05;
+    color: var(--text);
+  }
+  .page-hero h1 em { font-style: italic; color: var(--orange); }
+  .page-hero p {
+    margin-top: 1.5rem;
+    font-size: 21px; color: var(--text);
+    line-height: 1.7;
+    max-width: 720px;
+    margin-left: auto; margin-right: auto;
+  }
+
+  /* MAIN CONTENT */
+  .content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 5rem 4rem;
+  }
+
+  /* DOWNLOAD CARDS */
+  .download-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-bottom: 5rem;
+  }
+  .download-card {
+    background: #F8F8F6;
+    border: 1px solid var(--gray-2);
+    padding: 2.5rem;
+    position: relative;
+    transition: transform 0.4s, box-shadow 0.4s, border-color 0.4s;
+    text-decoration: none;
+    color: inherit;
+    display: flex; flex-direction: column;
+  }
+  .download-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--orange);
+    box-shadow: 0 25px 50px rgba(0,0,0,0.08);
+  }
+  .download-card.featured {
+    background: linear-gradient(135deg, var(--orange-pale) 0%, #ffffff 100%);
+    border-color: rgba(255,136,0,0.3);
+  }
+  .download-icon {
+    width: 60px; height: 60px;
+    background: var(--orange-pale);
+    color: var(--orange);
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 1.5rem;
+    transition: background 0.3s;
+  }
+  .download-card.featured .download-icon {
+    background: var(--orange);
+    color: #ffffff;
+  }
+  .download-card:hover .download-icon {
+    background: var(--orange);
+    color: #ffffff;
+  }
+  .download-icon svg { width: 28px; height: 28px; stroke: currentColor; fill: none; stroke-width: 1.6; }
+  .download-label {
+    font-size: 12px; letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--orange);
+    margin-bottom: 0.6rem;
+  }
+  .download-card h3 {
+    font-family: var(--serif);
+    font-size: 2rem; font-weight: 400;
+    line-height: 1.2;
+    margin-bottom: 0.8rem;
+  }
+  .download-card p {
+    font-size: 21px; color: var(--text);
+    line-height: 1.6;
+    margin-bottom: 1.8rem;
+    flex-grow: 1;
+  }
+  .download-btn {
+    display: inline-flex; align-items: center; gap: 0.7rem;
+    font-size: 0.85rem; letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: #ffffff; background: var(--orange);
+    padding: 1rem 2rem;
+    transition: background 0.3s, transform 0.2s;
+    align-self: flex-start;
+  }
+  .download-card:hover .download-btn { background: var(--orange-deep); }
+  .download-meta {
+    margin-top: 1rem;
+    font-size: 13px;
+    color: var(--text-mute);
+    letter-spacing: 0.05em;
+  }
+
+  /* INSTRUCTIONS */
+  .instructions {
+    background: var(--gray-1);
+    padding: 5rem 4rem;
+    margin: 0 -4rem;
+    border-radius: 0;
+  }
+  .instructions-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+  .instructions-header {
+    text-align: center;
+    margin-bottom: 4rem;
+  }
+  .instructions-header h2 {
+    font-family: var(--serif);
+    font-size: clamp(2.4rem, 4.5vw, 3.4rem);
+    font-weight: 300;
+    line-height: 1.1;
+    color: var(--text);
+  }
+  .instructions-header h2 em { font-style: italic; color: var(--orange); }
+  .instructions-header p {
+    margin-top: 1rem;
+    font-size: 21px;
+    color: var(--text);
+    max-width: 700px;
+    margin-left: auto; margin-right: auto;
+    line-height: 1.6;
+  }
+  .instructions-grid {
+    display: grid;
+    gap: 1.5rem;
+  }
+  .instr-card {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 2rem;
+    align-items: start;
+    background: #F8F8F6;
+    padding: 2rem 2.5rem;
+    border-left: 4px solid var(--orange);
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  .instr-card:hover {
+    transform: translateX(6px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.06);
+  }
+  .instr-num {
+    font-family: var(--serif);
+    font-size: 3.5rem;
+    font-weight: 300;
+    color: var(--orange);
+    line-height: 1;
+    opacity: 0.6;
+  }
+  .instr-content h4 {
+    font-family: var(--serif);
+    font-size: 1.6rem;
+    font-weight: 400;
+    color: var(--text);
+    margin-bottom: 0.7rem;
+    line-height: 1.3;
+  }
+  .instr-content p {
+    font-size: 21px;
+    color: var(--text);
+    line-height: 1.65;
+  }
+  .instr-content strong {
+    color: var(--orange-deep);
+    font-weight: 500;
+  }
+  .instr-content code {
+    background: var(--orange-pale);
+    color: var(--orange-deep);
+    padding: 0.1rem 0.5rem;
+    font-family: var(--sans);
+    font-weight: 500;
+    border-radius: 3px;
+    font-size: 0.95em;
+  }
+
+  /* ABS TABLE */
+  .abs-table {
+    margin-top: 1rem;
+    background: var(--gray-1);
+    padding: 1.2rem 1.5rem;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.8rem 1.5rem;
+    font-size: 18px;
+  }
+  .abs-table-key {
+    font-weight: 500;
+    color: var(--orange-deep);
+    font-family: var(--sans);
+  }
+  .abs-table-val {
+    color: var(--text);
+  }
+
+  /* CONTACTS */
+  .contact-section {
+    padding: 5rem 0;
+  }
+  .contact-header {
+    text-align: center;
+    margin-bottom: 3rem;
+  }
+  .contact-header h2 {
+    font-family: var(--serif);
+    font-size: clamp(2.4rem, 4.5vw, 3.4rem);
+    font-weight: 300;
+    line-height: 1.1;
+  }
+  .contact-header h2 em { font-style: italic; color: var(--orange); }
+  .contact-header p {
+    margin-top: 1rem;
+    font-size: 21px;
+    color: var(--text);
+  }
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+  .contact-card {
+    background: #F8F8F6;
+    border: 1px solid var(--gray-2);
+    padding: 2.5rem;
+    text-align: center;
+    transition: border-color 0.3s, transform 0.3s, box-shadow 0.3s;
+  }
+  .contact-card:hover {
+    border-color: var(--orange);
+    transform: translateY(-4px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.06);
+  }
+  .contact-pin {
+    width: 56px; height: 56px;
+    background: var(--orange-pale);
+    color: var(--orange);
+    display: flex; align-items: center; justify-content: center;
+    margin: 0 auto 1.5rem;
+  }
+  .contact-pin svg { width: 24px; height: 24px; stroke: currentColor; fill: none; stroke-width: 1.6; }
+  .contact-card h4 {
+    font-family: var(--serif);
+    font-size: 1.7rem;
+    font-weight: 400;
+    margin-bottom: 0.8rem;
+  }
+  .contact-card-address {
+    font-size: 21px;
+    color: var(--text);
+    line-height: 1.55;
+    margin-bottom: 1.2rem;
+  }
+  .contact-email {
+    font-size: 1rem;
+    color: var(--orange);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.25s;
+  }
+  .contact-email:hover { border-bottom-color: var(--orange); }
+
+  /* CTA STRIP */
+  .cta-strip {
+    background: var(--orange);
+    color: white;
+    text-align: center;
+    padding: 4rem 4rem;
+  }
+  .cta-strip h2 {
+    font-family: var(--serif);
+    font-size: clamp(2rem, 3.5vw, 2.8rem);
+    font-weight: 300;
+    margin-bottom: 1rem;
+  }
+  .cta-strip h2 em { font-style: italic; }
+  .cta-strip p {
+    font-size: 19px;
+    color: rgba(255,255,255,0.92);
+    margin-bottom: 1.8rem;
+    max-width: 600px;
+    margin-left: auto; margin-right: auto;
+    line-height: 1.55;
+  }
+  .btn-on-orange {
+    font-size: 0.85rem; letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--orange); background: white;
+    padding: 1.1rem 2.4rem; text-decoration: none;
+    transition: background 0.3s, color 0.3s, transform 0.2s;
+    display: inline-flex; align-items: center; gap: 0.7rem;
+  }
+  .btn-on-orange:hover { background: var(--text); color: white; transform: translateY(-2px); }
+  /* FOOTER — bara simplă pe negru */
+  footer {
+    background: #F8F8F6;
+    padding: 3rem 4rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid rgba(255,136,0,0.25);
+    gap: 2rem;
+    flex-wrap: wrap;
+  }
+  .footer-logo { text-decoration: none; display: flex; align-items: center; }
+  .footer-logo-img { height: 50px; width: auto; object-fit: contain; }
+  .footer-copy {
+    font-size: 15px;
+    color: rgba(0,0,0,0.55);
+    letter-spacing: 0.03em;
+    text-align: center;
+    flex: 1;
+    min-width: 200px;
+  }
+  
+  
+  
+  
+  @media (max-width: 768px) {
+    footer { flex-direction: column; gap: 1.5rem; padding: 2.5rem 1.5rem; text-align: center; }
+    .footer-copy { font-size: 14px; }
+  }
+
+  /* REVEAL */
+  .reveal {
+    opacity: 0; transform: translateY(30px);
+    transition: opacity 0.7s, transform 0.7s;
+  }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+  .delay-1 { transition-delay: 0.1s; }
+  .delay-2 { transition-delay: 0.2s; }
+  .delay-3 { transition-delay: 0.3s; }
+  .delay-4 { transition-delay: 0.4s; }
+  .delay-5 { transition-delay: 0.5s; }
+  .delay-6 { transition-delay: 0.6s; }
+
+  /* RESPONSIVE */
+  @media (max-width: 900px) {
+    nav { padding: 1rem 1.5rem; }
+    .nav-links { display: none; }
+    .page-hero { padding: 8rem 1.5rem 4rem; }
+    .content { padding: 3rem 1.5rem; }
+    .instructions { padding: 4rem 1.5rem; margin: 0 -1.5rem; }
+    .download-section, .contact-grid { grid-template-columns: 1fr; gap: 1.5rem; }
+    .instr-card { grid-template-columns: 1fr; gap: 0.5rem; padding: 1.5rem; }
+    .cta-strip { padding: 3rem 1.5rem; }
+  }
+
+  /* MOBILE — small phones */
+  @media (max-width: 480px) {
+    nav { padding: 0.6rem 1rem; }
+    .nav-logo-img { height: 38px !important; }
+    nav.scrolled .nav-logo-img { height: 32px !important; }
+    .nav-cta { padding: 0.6rem 1.2rem; font-size: 0.7rem; }
+  }
+
+  /* ── MOBILE MENU (Hamburger) ── */
+  .menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+    z-index: 110;
+    flex-direction: column;
+    gap: 5px;
+    width: 40px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+  }
+  .menu-toggle span {
+    display: block;
+    width: 24px;
+    height: 2px;
+    background: var(--orange, #FF8800);
+    transition: transform 0.35s, opacity 0.25s;
+    transform-origin: center;
+  }
+  .menu-toggle.active span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+  .menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+  }
+  .menu-toggle.active span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+  
+  .mobile-menu {
+    display: none;
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(255,255,255,0.98);
+    backdrop-filter: blur(20px);
+    z-index: 105;
+    padding: 6rem 2rem 2rem;
+    flex-direction: column;
+    gap: 0;
+    overflow-y: auto;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.35s;
+  }
+  .mobile-menu.active {
+    opacity: 1;
+    pointer-events: auto;
+  }
+  .mobile-menu a {
+    display: block;
+    padding: 1.2rem 0;
+    border-bottom: 1px solid rgba(255,136,0,0.15);
+    font-size: 1.4rem;
+    font-family: var(--serif, Georgia, serif);
+    color: #111;
+    text-decoration: none;
+    letter-spacing: 0.02em;
+    transition: color 0.25s, padding-left 0.25s;
+  }
+  .mobile-menu a:hover, .mobile-menu a.active {
+    color: var(--orange, #FF8800);
+    padding-left: 0.5rem;
+  }
+  .mobile-menu-cta {
+    margin-top: 2rem;
+    text-align: center;
+    padding: 1rem 2rem !important;
+    background: var(--orange, #FF8800);
+    color: white !important;
+    border-bottom: none !important;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    font-size: 0.85rem !important;
+    font-family: var(--sans, system-ui) !important;
+  }
+  .mobile-menu-cta:hover {
+    background: var(--orange-deep, #E67500);
+    color: white !important;
+    padding-left: 2rem !important;
+  }
+  .mobile-menu-contact {
+    margin-top: 2rem;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255,136,0,0.2);
+  }
+  .mobile-menu-contact-item {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    padding: 0.7rem 0;
+    font-size: 15px;
+    color: #444;
+    text-decoration: none;
+  }
+  .mobile-menu-contact-item:hover { color: var(--orange, #FF8800); }
+  .mobile-menu-contact-item svg {
+    width: 16px; height: 16px;
+    stroke: var(--orange, #FF8800);
+    fill: none;
+    flex-shrink: 0;
+  }
+  body.menu-open { overflow: hidden; }
+
+  @media (max-width: 900px) {
+    .nav-links { display: none !important; }
+    .nav-cta { display: none !important; }
+    .menu-toggle { display: flex; }
+    .mobile-menu { display: flex; }
+  }
+  @media (max-width: 480px) {
+    .mobile-menu { padding: 5.5rem 1.5rem 2rem; }
+    .mobile-menu a { font-size: 1.2rem; padding: 1rem 0; }
+  }
+
+  /* ── EXTRA RESPONSIVE — TABLET & MOBILE OPTIMIZED ── */
+  @media (max-width: 900px) {
+    nav { padding: 0.8rem 1.5rem; }
+    .nav-logo-img { height: 55px !important; }
+  }
+  @media (max-width: 768px) {
+    .page-hero { padding: 7rem 1.5rem 3rem; }
+    .page-hero h1 { font-size: clamp(2rem, 7vw, 3rem) !important; line-height: 1.1; }
+    .page-hero p { font-size: 17px; line-height: 1.55; }
+    section { padding-left: 1.5rem !important; padding-right: 1.5rem !important; }
+  }
+  @media (max-width: 480px) {
+    nav { padding: 0.6rem 1rem; }
+    .nav-logo-img { height: 42px !important; }
+    .menu-toggle { padding: 6px; }
+  }
+
+  /* ── TOP BAR (phones + search) ── */
+  .topbar {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 99;
+    background: var(--dark, #1A1A1A);
+    color: rgba(255,255,255,0.85);
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 1.5rem;
+    padding: 0.55rem 4rem;
+    font-size: 13px;
+    letter-spacing: 0.05em;
+    border-bottom: 1px solid rgba(255,136,0,0.2);
+  }
+  .topbar-phone {
+    color: rgba(255,255,255,0.85);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    transition: color 0.25s;
+  }
+  .topbar-phone:hover { color: var(--orange, #FF8800); }
+  .topbar-phone-label {
+    color: var(--orange, #FF8800);
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    font-size: 11px;
+  }
+  .topbar-search-btn {
+    background: none;
+    border: 1px solid rgba(255,136,0,0.3);
+    color: var(--orange, #FF8800);
+    cursor: pointer;
+    padding: 5px 10px;
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    font-family: inherit;
+    transition: background 0.25s, border-color 0.25s;
+    margin-left: 0.5rem;
+  }
+  .topbar-search-btn:hover {
+    background: rgba(255,136,0,0.12);
+    border-color: var(--orange, #FF8800);
+  }
+  .topbar-search-btn svg {
+    width: 14px; height: 14px;
+    stroke: currentColor; fill: none; stroke-width: 2;
+  }
+  /* Adjust nav position to account for topbar */
+  body.has-topbar nav { top: 38px; }
+  body.has-topbar { padding-top: 38px; }
+  
+  /* SEARCH OVERLAY (popup style) */
+  .search-overlay {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 200;
+    background: rgba(255,255,255,0.98);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(255,136,0,0.2);
+    padding: 1.5rem 4rem;
+    transform: translateY(-100%);
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+  }
+  .search-overlay.active { transform: translateY(0); }
+  .search-overlay-inner { max-width: 900px; margin: 0 auto; }
+  .search-input-wrap {
+    display: flex; align-items: center; gap: 1rem;
+    border-bottom: 2px solid var(--orange, #FF8800);
+    padding-bottom: 0.8rem;
+  }
+  .search-input-wrap svg {
+    width: 24px; height: 24px;
+    stroke: var(--orange, #FF8800);
+    fill: none; stroke-width: 2;
+    flex-shrink: 0;
+  }
+  .search-input {
+    flex: 1;
+    border: none; outline: none;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 1.8rem; font-weight: 300;
+    color: var(--text, #111);
+    background: transparent;
+    padding: 0.4rem 0;
+  }
+  .search-input::placeholder { color: rgba(0,0,0,0.3); font-style: italic; }
+  .search-close {
+    background: none; border: none; cursor: pointer;
+    color: var(--text-mute, #888); padding: 8px;
+    transition: color 0.2s;
+  }
+  .search-close:hover { color: var(--orange, #FF8800); }
+  .search-close svg {
+    width: 20px; height: 20px;
+    stroke: currentColor; fill: none; stroke-width: 2;
+  }
+  .search-hint {
+    margin-top: 0.8rem;
+    font-size: 13px;
+    color: var(--text-mute, #888);
+  }
+  .search-results {
+    margin-top: 1.5rem;
+    max-height: 60vh;
+    overflow-y: auto;
+    padding-right: 0.5rem;
+  }
+  .search-results::-webkit-scrollbar { width: 6px; }
+  .search-results::-webkit-scrollbar-thumb { background: var(--orange, #FF8800); border-radius: 3px; }
+  .search-result {
+    display: flex; align-items: center; gap: 1rem;
+    padding: 0.8rem;
+    text-decoration: none;
+    color: inherit;
+    transition: background 0.2s;
+    border-bottom: 1px solid rgba(0,0,0,0.06);
+  }
+  .search-result:hover { background: rgba(255,136,0,0.06); }
+  .search-result-img {
+    width: 50px; height: 50px;
+    background: var(--gray-1, #ffffff);
+    flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    overflow: hidden;
+  }
+  .search-result-img img { width: 100%; height: 100%; object-fit: contain; padding: 4px; }
+  .search-result-info { flex: 1; min-width: 0; }
+  .search-result-name {
+    font-size: 14px; font-weight: 500;
+    color: var(--text, #111);
+    margin-bottom: 0.2rem;
+    overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  }
+  .search-result-meta {
+    font-size: 12px;
+    color: var(--text-mute, #888);
+  }
+  .search-result-brand {
+    color: var(--orange, #FF8800);
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+  }
+  .search-empty {
+    padding: 2rem; text-align: center;
+    color: var(--text-mute, #888);
+    font-style: italic;
+  }
+  body.search-open { overflow: hidden; }
+  
+  @media (max-width: 900px) {
+    .topbar { padding: 0.5rem 1rem; gap: 0.8rem; font-size: 11px; flex-wrap: wrap; justify-content: center; }
+    .topbar-phone-label { font-size: 10px; letter-spacing: 0.08em; }
+    .topbar-search-btn { padding: 4px 8px; font-size: 10px; }
+    .search-overlay { padding: 1.2rem 1.5rem; }
+    .search-input { font-size: 1.4rem; }
+  }
+  @media (max-width: 480px) {
+    .topbar { gap: 0.6rem; padding: 0.4rem 0.8rem; }
+    .topbar-phone { font-size: 11px; gap: 0.3rem; }
+  }
+
+nav.scrolled { background: rgba(255,255,255,0.97); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid rgba(0,0,0,0.06); box-shadow: 0 4px 30px rgba(0,0,0,0.06); }
+
+/* ── Footer (canonical, sync with index.html) ── */
+footer.site-footer {
+  background: #1A1A1A;
+  color: rgba(255,255,255,0.85);
+  padding: 4rem clamp(1.5rem, 6vw, 6rem) 2rem;
+  font-family: 'DM Sans', system-ui, sans-serif;
+}
+footer.site-footer .footer-grid {
+  max-width: 1400px; margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  gap: 3rem;
+  padding-bottom: 3rem;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+footer.site-footer .footer-brand img { height: 60px; width: auto; margin-bottom: 1.2rem; filter: brightness(0) invert(1); opacity: 0.95; }
+footer.site-footer .footer-brand p { color: rgba(255,255,255,0.6); font-size: 0.9rem; line-height: 1.6; max-width: 320px; }
+footer.site-footer .footer-col h4 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.05rem; font-weight: 400;
+  color: #fff;
+  margin-bottom: 1.2rem;
+}
+footer.site-footer .footer-col a {
+  display: block;
+  font-size: 0.88rem;
+  color: rgba(255,255,255,0.7);
+  text-decoration: none;
+  margin-bottom: 0.7rem;
+  transition: color 0.3s, padding-left 0.3s;
+}
+footer.site-footer .footer-col a:hover { color: #FF8800; padding-left: 6px; }
+footer.site-footer .footer-bottom {
+  max-width: 1400px; margin: 0 auto;
+  padding-top: 2rem;
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: 1rem;
+  color: rgba(255,255,255,0.5);
+  font-size: 0.78rem;
+}
+footer.site-footer .footer-socials { display: flex; gap: 0.8rem; }
+footer.site-footer .footer-socials a {
+  width: 38px; height: 38px;
+  border: 1px solid rgba(255,255,255,0.18);
+  display: flex; align-items: center; justify-content: center;
+  transition: background 0.3s, border-color 0.3s;
+}
+footer.site-footer .footer-socials a:hover { background: #FF8800; border-color: #FF8800; }
+footer.site-footer .footer-socials svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 1.5; color: #fff; }
+footer.site-footer .footer-legal { display: flex; gap: 1.2rem; }
+footer.site-footer .footer-legal a { color: rgba(255,255,255,0.5); text-decoration: none; transition: color 0.3s; }
+footer.site-footer .footer-legal a:hover { color: #FF8800; }
+@media (max-width: 900px) {
+  footer.site-footer .footer-grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
+}
+@media (max-width: 560px) {
+  footer.site-footer .footer-grid { grid-template-columns: 1fr; }
+  footer.site-footer .footer-bottom { flex-direction: column; text-align: center; }
+}
+
+/* Push footer-bottom (copyright + socials + legal) much lower */
+footer.site-footer { padding: 4rem clamp(1.5rem, 6vw, 6rem) 0; }
+footer.site-footer .footer-grid { padding-bottom: 5rem; }
+footer.site-footer .footer-bottom { padding-top: 4rem; padding-bottom: 1.5rem; margin-top: 2rem; }
+</style>
+<link rel="manifest" href="manifest.json">
+<style>
+/* Page loader (sync with index.html) */
+.loader { position: fixed; inset: 0; background: #FFF8E1; z-index: 9999; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.6rem; transition: opacity 0.6s ease, visibility 0.6s; }
+.loader.gone { opacity: 0; visibility: hidden; pointer-events: none; }
+.loader img { width: 110px; height: auto; opacity: 0.9; animation: loaderFade 1.4s ease-in-out infinite; }
+.loader-bar { width: 180px; height: 1px; background: rgba(0,0,0,0.1); overflow: hidden; position: relative; }
+.loader-bar::after { content: ''; position: absolute; inset: 0; background: #FF8800; transform: translateX(-100%); animation: loaderProgress 1.4s ease-in-out infinite; }
+@keyframes loaderFade { 0%,100% { opacity: 0.55; } 50% { opacity: 1; } }
+@keyframes loaderProgress { 0% { transform: translateX(-100%); } 50% { transform: translateX(0%); } 100% { transform: translateX(100%); } }
+</style>
+</head>
+<body class="has-topbar">
+<div class="loader" id="loader" aria-hidden="true"><img src="otto-logo-v4.png" alt=""><div class="loader-bar"></div></div>
+
+<!-- TOP BAR — phones + search -->
+<div class="topbar">
+  <a href="tel:0765831614" class="topbar-phone">
+    <span class="topbar-phone-label">Timișoara:</span>
+    <span>0765 831 614</span>
+  </a>
+  <a href="tel:0730004094" class="topbar-phone">
+    <span class="topbar-phone-label">Arad:</span>
+    <span>0730 004 094</span>
+  </a>
+  <button class="topbar-search-btn" id="searchToggle" aria-label="Caută produse">
+    <svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+    Caută
+  </button>
+</div>
+
+<nav>
+  <a href="index.html" class="nav-logo">
+    <img src="otto-logo-v4.png" alt="OTTO" class="nav-logo-img" />
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Acasă</a></li>
+    <li><a href="furnizori.html">Furnizori</a></li>
+    <li><a href="catalog/index.html">Catalog</a></li>
+    <li><a href="culori.html">Culori</a></li>
+    <li><a href="fronturi.html">Fronturi</a></li>
+    <li><a href="formular-cote.html" class="active">Formular cote</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="contact.html" class="nav-cta">Solicită ofertă</a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Meniu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+</nav>
+
+<!-- SEARCH OVERLAY -->
+<div class="search-overlay" id="searchOverlay">
+  <div class="search-overlay-inner">
+    <div class="search-input-wrap">
+      <svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <input type="text" id="searchInput" class="search-input" placeholder="Caută produse..." autocomplete="off">
+      <button class="search-close" id="searchClose" aria-label="Închide">
+        <svg viewBox="0 0 24 24" fill="none"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Acasă</a>
+  <a href="furnizori.html">Furnizori</a>
+  <a href="catalog/index.html">Catalog</a>
+  <a href="formular-cote.html" class="active">Formular cote</a>
+  <a href="contact.html">Contact</a>
+  <a href="contact.html" class="mobile-menu-cta">Solicită ofertă</a>
+  <div class="mobile-menu-contact">
+    <a href="tel:0765831614" class="mobile-menu-contact-item">
+      <svg viewBox="0 0 24 24" stroke-width="1.8" fill="none"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.95 13a19.79 19.79 0 01-3.07-8.67A2 2 0 012.88 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+      Timișoara: 0765 831 614
+    </a>
+    <a href="tel:0730004094" class="mobile-menu-contact-item">
+      <svg viewBox="0 0 24 24" stroke-width="1.8" fill="none"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.95 13a19.79 19.79 0 01-3.07-8.67A2 2 0 012.88 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+      Arad: 0730 004 094
+    </a>
+    <a href="mailto:otto.comenzi@gmail.com" class="mobile-menu-contact-item">
+      <svg viewBox="0 0 24 24" stroke-width="1.8" fill="none"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+      otto.comenzi@gmail.com
+    </a>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="page-hero">
+  <div class="page-hero-content">
+    <div class="eyebrow">Comenzi materiale</div>
+    <h1>Formular <em>cote</em></h1>
+    <p>Descarcă fișa de cote, completeaz-o cu dimensiunile pieselor tale și trimite-o la unul din punctele noastre de lucru pentru a primi oferta de debitare.</p>
+  </div>
+</section>
+
+<!-- DOWNLOADS -->
+<section class="content">
+  <div class="download-section">
+
+    <a href="https://otto.info.ro/wp-content/uploads/2023/04/Lista-de-cote-Otto_V1.57.xls" target="_blank" rel="noopener" class="download-card featured">
+      <div class="download-icon">
+        <svg viewBox="0 0 24 24" fill="none">
+          <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+          <path d="M14 2v6h6M8 13h8M8 17h8M8 9h2"/>
+        </svg>
+      </div>
+      <div class="download-label">Document principal</div>
+      <h3>Fișa de cote OTTO</h3>
+      <p>Șablonul oficial pentru completarea dimensiunilor pieselor de PAL, în format Excel. Versiunea V1.57.</p>
+      <span class="download-btn">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+        </svg>
+        Descarcă fișa
+      </span>
+      <div class="download-meta">Format: Excel (.xls)</div>
+    </a>
+
+    <a href="https://otto.info.ro/wp-content/uploads/2026/03/Exemplar.xls" target="_blank" rel="noopener" class="download-card">
+      <div class="download-icon">
+        <svg viewBox="0 0 24 24" fill="none">
+          <circle cx="12" cy="12" r="10"/>
+          <path d="M9 12l2 2 4-4"/>
+        </svg>
+      </div>
+      <div class="download-label">Model completat</div>
+      <h3>Exemplu fișă de cote</h3>
+      <p>Un model concret de fișă completată corect, util ca referință înainte să trimiți comanda ta.</p>
+      <span class="download-btn">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+        </svg>
+        Vezi exemplul
+      </span>
+      <div class="download-meta">Format: Excel (.xls)</div>
+    </a>
+
+  </div>
+
+  <!-- INSTRUCTIONS -->
+  <div class="instructions">
+    <div class="instructions-inner">
+      <div class="instructions-header">
+        <div class="eyebrow reveal">Ghid completare</div>
+        <h2 class="reveal delay-1">Cum se completează <em>fișa de cote</em></h2>
+        <p class="reveal delay-2">Câteva reguli importante pentru ca debitarea să fie făcută exact așa cum ai nevoie.</p>
+      </div>
+
+      <div class="instructions-grid">
+
+        <div class="instr-card reveal">
+          <div class="instr-num">01</div>
+          <div class="instr-content">
+            <h4>Dimensiunile se exprimă în milimetri</h4>
+            <p>Toate dimensiunile se introduc în tabel <strong>exclusiv în milimetri</strong>. Valorile sunt considerate finale și includ deja grosimea cantului aplicat — piesele sunt prelucrate pentru aplicarea cantului ABS.</p>
+          </div>
+        </div>
+
+        <div class="instr-card reveal delay-1">
+          <div class="instr-num">02</div>
+          <div class="instr-content">
+            <h4>Orientarea fibrei (L1/L2 vs. l1/l2)</h4>
+            <p><code>L1/L2</code> indică direcția fibrei piesei — relevant atunci când decorul are model. <code>l1/l2</code> reprezintă direcția opusă fibrei.</p>
+            <p style="margin-top: 0.5rem;">Dacă orientarea fibrei nu este importantă, setează valoarea <code>1</code> în coloana <strong>„Orientabilă”</strong>.</p>
+          </div>
+        </div>
+
+        <div class="instr-card reveal delay-2">
+          <div class="instr-num">03</div>
+          <div class="instr-content">
+            <h4>Aplicarea cantului ABS</h4>
+            <p>Pentru câmpurile <strong>ABS lungime</strong> și <strong>ABS lățime</strong>, completează după caz una dintre opțiunile de mai jos:</p>
+            <div class="abs-table">
+              <div class="abs-table-key">0.4</div><div class="abs-table-val">Cant 0.4 mm</div>
+              <div class="abs-table-key">0.8</div><div class="abs-table-val">Cant 0.8 mm</div>
+              <div class="abs-table-key">1.3</div><div class="abs-table-val">Cant 1.0 mm</div>
+              <div class="abs-table-key">2</div><div class="abs-table-val">Cant 2.0 mm (inclusiv pentru piese dublate)</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="instr-card reveal delay-3">
+          <div class="instr-num">04</div>
+          <div class="instr-content">
+            <h4>Găuri de balamale</h4>
+            <p>În coloana <strong>„Observații”</strong> notează <code>GB</code> urmat de numărul de găuri dorit și dimensiunea laturii pe care se aplică.</p>
+            <p style="margin-top: 0.5rem;">Exemplu: <code>3GB/728</code> sau <code>3GB/560</code> pentru o piesă de 728×560 mm.</p>
+            <p style="margin-top: 0.5rem;">Dacă dorești o distanță față de margine diferită de cea standard (10 cm), specifică acest lucru în coloana de observații.</p>
+          </div>
+        </div>
+
+        <div class="instr-card reveal delay-4">
+          <div class="instr-num">05</div>
+          <div class="instr-content">
+            <h4>Culori diferite = fișiere separate</h4>
+            <p>Pentru <strong>fiecare culoare diferită</strong>, creează un fișier separat sau o foaie de lucru nouă în Excel. Acest lucru ne ajută să procesăm comanda mai rapid și mai precis.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTACTS -->
+  <div class="contact-section">
+    <div class="contact-header">
+      <div class="eyebrow reveal">Unde trimiți fișa</div>
+      <h2 class="reveal delay-1">Punctele noastre de <em>contact</em></h2>
+      <p class="reveal delay-2">După ce ai completat fișa, trimite-o pe email la punctul de lucru cel mai apropiat.</p>
+    </div>
+    <div class="contact-grid">
+
+      <div class="contact-card reveal">
+        <div class="contact-pin">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <h4>Punct de lucru Timișoara</h4>
+        <div class="contact-card-address">
+          Str. Aristide Demetriade, nr. 1-5<br>
+          Timișoara, Județul Timiș, România
+        </div>
+        <a href="mailto:otto.comenzi@gmail.com" class="contact-email">otto.comenzi@gmail.com</a>
+      </div>
+
+      <div class="contact-card reveal delay-1">
+        <div class="contact-pin">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <h4>Punct de lucru Arad</h4>
+        <div class="contact-card-address">
+          Str. Poetului, nr. 1/C<br>
+          Arad, Județul Arad, România
+        </div>
+        <a href="mailto:otto.arad@gmail.com" class="contact-email">otto.arad@gmail.com</a>
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+<!-- CTA -->
+<section class="cta-strip">
+  <h2>Ai întrebări <em>despre formular?</em></h2>
+  <p>Echipa noastră îți răspunde prompt cu informații tehnice și consultanță pentru completarea corectă a fișei.</p>
+  <a href="contact.html" class="btn-on-orange">
+    Contactează-ne
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+  </a>
+</section>
+
+<!-- FOOTER -->
+<style>
+  
+  
+  
+  
+  footer.site-footer 
+  
+  footer.site-footer 
+  
+  
+  
+  footer.site-footer 
+  
+  
+  
+  footer.site-footer 
+  @media (max-width: 900px) {
+    
+  }
+  @media (max-width: 560px) {
+    
+    
+  }
+</style>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <img src="otto-logo-v4.png" alt="OTTO">
+      <p>SC OTTO SRL — Furnizor de materiale și accesorii premium pentru mobilier. 20 de ani de experiență, trei sedii regionale, 16 furnizori parteneri.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Companie</h4>
+      <a href="index.html">Acasă</a>
+      <a href="furnizori.html">Furnizori</a>
+      <a href="catalog/index.html">Catalog produse</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="footer-col">
+      <h4>Servicii</h4>
+      <a href="furnizori.html">Materiale</a>
+      <a href="catalog/index.html">Accesorii</a>
+      <a href="formular-cote.html">Debitare PAL/MDF</a>
+      <a href="contact.html">Consultanță</a>
+    </div>
+    <div class="footer-col">
+      <h4>Locații</h4>
+      <a href="tel:0765831614">Timișoara · 0765 831 614</a>
+      <a href="tel:0730004094">Arad · 0730 004 094</a>
+      <a href="mailto:otto.comenzi@gmail.com">otto.comenzi@gmail.com</a>
+      <a href="contact.html">Adrese complete</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div>© 2026 SC OTTO SRL · Excelența Mobilierului · CUI 18784768 · J35/2002/2006</div>
+    <div class="footer-socials">
+      <a href="https://www.facebook.com/scottosrl/" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+      <a href="https://www.instagram.com/ottosrltimisoara/" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+    </div>
+    <div class="footer-legal">
+      <a href="confidentialitate.html">Confidențialitate</a>
+      <a href="termeni.html">Termeni</a>
+    </div>
+  </div>
+</footer>
+
+<script src="catalog/search-data.js"></script>
+<script>
+  
+
+  // Mobile menu toggle
+
+  // Search overlay
+  // Will be called immediately after definitions
+  const searchToggle = document.getElementById('searchToggle');
+  const searchOverlay = document.getElementById('searchOverlay');
+  const searchClose = document.getElementById('searchClose');
+  const searchInput = document.getElementById('searchInput');
+  const searchResults = document.getElementById('searchResults');
+  const CATALOG_PREFIX = 'catalog/';
+  let searchData = null;
+  let searchDataLoading = false;
+  
+  function loadSearchData() {
+    if (!searchData && window.OTTO_SEARCH_DATA) {
+      searchData = window.OTTO_SEARCH_DATA;
+    }
+  }
+  function openSearch() {
+    if (!searchOverlay) return;
+    searchOverlay.classList.add('active');
+    document.body.classList.add('search-open');
+    setTimeout(() => searchInput && searchInput.focus(), 100);
+    loadSearchData();
+  }
+  function closeSearch() {
+    if (!searchOverlay) return;
+    searchOverlay.classList.remove('active');
+    document.body.classList.remove('search-open');
+    if (searchInput) searchInput.value = '';
+    if (searchResults) searchResults.innerHTML = '';
+  }
+  function normalize(s) {
+    return s.toLowerCase()
+      .replace(/[ăâ]/g,'a').replace(/[î]/g,'i')
+      .replace(/[șş]/g,'s').replace(/[țţ]/g,'t')
+      .replace(/[äöü]/g,c=>({ä:'a',ö:'o',ü:'u'})[c]);
+  }
+  function performSearch(query) {
+    if (!searchData) loadSearchData();  // ensure loaded
+    if (!searchData || !query.trim()) { searchResults.innerHTML = ''; return; }
+    const q = normalize(query.trim());
+    const terms = q.split(/\s+/).filter(t => t.length > 0);
+    
+    function termVariants(t) {
+      const variants = [t];
+      if (t.length > 4) {
+        if (t.endsWith('e')) variants.push(t.slice(0, -1));
+        if (t.endsWith('uri')) variants.push(t.slice(0, -3));
+        if (t.endsWith('i')) variants.push(t.slice(0, -1));
+        if (t.endsWith('le')) variants.push(t.slice(0, -2));
+      }
+      return variants;
+    }
+    
+    const matches = searchData.filter(p => {
+      const hay = normalize((p.n||'') + ' ' + (p.b||'') + ' ' + (p.d||'') + ' ' + (p.k||'') + ' ' + (p.c||''));
+      return terms.every(t => {
+        const variants = termVariants(t);
+        return variants.some(v => hay.includes(v));
+      });
+    }).slice(0, 30);
+    if (matches.length === 0) {
+      searchResults.innerHTML = '<div class="search-empty">Niciun produs găsit pentru „' + query + '"</div>';
+      return;
+    }
+    searchResults.innerHTML = matches.map(p => {
+      const img = p.i ? '<img src="' + p.i + '" alt="" loading="lazy">' : '<span style="color:#aaa;font-size:10px;">—</span>';
+      const brand = p.b ? '<span class="search-result-brand">' + p.b + '</span> · ' : '';
+      const url = CATALOG_PREFIX + 'produse/' + p.s + '.html';
+      return '<a href="' + url + '" class="search-result"><div class="search-result-img">' + img + '</div><div class="search-result-info"><div class="search-result-name">' + p.n + '</div><div class="search-result-meta">' + brand + p.c + '</div></div></a>';
+    }).join('');
+  }
+  // Initialize data
+  loadSearchData();
+  
+  if (searchToggle) searchToggle.addEventListener('click', openSearch);
+  if (searchClose) searchClose.addEventListener('click', closeSearch);
+  if (searchInput) {
+    let t;
+    searchInput.addEventListener('input', (e) => {
+      clearTimeout(t);
+      t = setTimeout(() => performSearch(e.target.value), 200);
+    });
+  }
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && searchOverlay && searchOverlay.classList.contains('active')) closeSearch();
+  });
+  if (searchOverlay) {
+    searchOverlay.addEventListener('click', (e) => {
+      if (e.target === searchOverlay) closeSearch();
+    });
+  }
+
+  const menuToggle = document.getElementById('menuToggle');
+  const mobileMenu = document.getElementById('mobileMenu');
+  if (menuToggle && mobileMenu) {
+    menuToggle.addEventListener('click', () => {
+      menuToggle.classList.toggle('active');
+      mobileMenu.classList.toggle('active');
+      document.body.classList.toggle('menu-open');
+    });
+    // Close menu when clicking a link
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        menuToggle.classList.remove('active');
+        mobileMenu.classList.remove('active');
+        document.body.classList.remove('menu-open');
+      });
+    });
+  }
+
+  const obs = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        obs.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -50px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+</script>
+
+<!-- COOKIE CONSENT BANNER -->
+<div id="cookieBanner" class="cookie-banner" style="display:none;" role="region" aria-label="Notificare cookie-uri">
+  <div class="cookie-content">
+    <p>
+      🍪 Site-ul nostru folosește doar <strong>cookie-uri tehnice esențiale</strong> pentru funcționarea corectă. 
+      Nu folosim cookie-uri de tracking sau publicitare. 
+      <a href="confidentialitate.html">Citește mai mult →</a>
+    </p>
+    <button type="button" class="cookie-btn" id="cookieAccept">Am înțeles</button>
+  </div>
+</div>
+<style>
+  .cookie-banner {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+    max-width: 540px;
+    margin-left: auto;
+    margin-right: auto;
+    background: #1A1A1A;
+    color: #fff;
+    padding: 18px 22px;
+    border-radius: 8px;
+    box-shadow: 0 12px 40px rgba(0,0,0,0.25);
+    z-index: 9999;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    animation: cookieSlide 0.4s ease-out;
+  }
+  @keyframes cookieSlide {
+    from { transform: translateY(60px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+  }
+  .cookie-content {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .cookie-content p { flex: 1; margin: 0; color: #ddd; min-width: 240px; }
+  .cookie-content a { color: #FFA033; text-decoration: underline; }
+  .cookie-content a:hover { color: #FF8800; }
+  .cookie-content strong { color: #fff; }
+  .cookie-btn {
+    background: #FF8800;
+    color: #fff;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background 0.2s;
+    white-space: nowrap;
+  }
+  .cookie-btn:hover { background: #E67500; }
+  @media (max-width: 480px) {
+    .cookie-banner { left: 10px; right: 10px; bottom: 10px; padding: 14px 16px; }
+    .cookie-content { flex-direction: column; align-items: stretch; }
+    .cookie-btn { width: 100%; }
+  }
+</style>
+<script>
+(function(){
+  if (typeof localStorage === 'undefined') return;
+  try {
+    if (!localStorage.getItem('otto_cookie_consent')) {
+      var banner = document.getElementById('cookieBanner');
+      if (banner) {
+        banner.style.display = 'block';
+        document.getElementById('cookieAccept').addEventListener('click', function(){
+          try { localStorage.setItem('otto_cookie_consent', '1'); } catch(e){}
+          banner.style.opacity = '0';
+          banner.style.transform = 'translateY(60px)';
+          banner.style.transition = 'all 0.3s';
+          setTimeout(function(){ banner.style.display = 'none'; }, 300);
+        });
+      }
+    }
+  } catch(e) {}
+})();
+</script>
+<!-- END COOKIE CONSENT BANNER -->
+
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function() {
+    navigator.serviceWorker.register('sw.js', { scope: '/' })
+      .catch(function() { /* silent fail */ });
+  });
+}
+</script>
+<script>(function(){var n=document.querySelector("nav");if(!n)return;function f(){n.classList.toggle("scrolled",window.scrollY>30)}f();window.addEventListener("scroll",f,{passive:true})})();</script>
+<script>
+(function(){
+  var loader = document.getElementById('loader');
+  if (!loader) return;
+  var hide = function(){ loader.classList.add('gone'); setTimeout(function(){ loader.remove(); }, 700); };
+  if (document.readyState === 'complete') hide();
+  else window.addEventListener('load', function(){ setTimeout(hide, 250); });
+  setTimeout(hide, 3500);
+})();
+</script>
+</body>
+</html>

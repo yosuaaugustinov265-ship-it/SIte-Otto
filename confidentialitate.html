@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="64x64" href="favicon-64.png">
+<link rel="icon" type="image/png" sizes="128x128" href="favicon-128.png">
+<link rel="apple-touch-icon" href="favicon-128.png">
+<link rel="shortcut icon" href="favicon.png">
+<title>Politica de Confidențialitate — OTTO Mobilier</title>
+<meta name="description" content="Politica OTTO Mobilier de protecție a datelor cu caracter personal conform GDPR. Cum colectăm, folosim și protejăm informațiile clienților noștri.">
+<meta name="keywords" content="GDPR, confidențialitate, protecție date, politică, OTTO">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://otto.info.ro/confidentialitate.html">
+<meta name="theme-color" content="#FF8800">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --orange: #FF8800;
+    --orange-deep: #E67500;
+    --dark: #1A1A1A;
+    --cream-1: #FFF8D6;
+    --cream-2: #EBD9B4;
+    --cream-3: #D4C19A;
+  }
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: #fff;
+    color: var(--dark);
+    line-height: 1.6;
+  }
+  .topbar {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 99;
+    background: var(--dark); color: rgba(255,255,255,0.85);
+    height: 38px; padding: 0 4rem;
+    display: flex; align-items: center; justify-content: flex-end; gap: 1.5rem;
+    font-size: 13px; letter-spacing: 0.05em;
+    border-bottom: 1px solid rgba(230,215,184,0.3);
+    white-space: nowrap;
+  }
+  .topbar-phone {
+    color: rgba(255,255,255,0.85); text-decoration: none;
+    display: inline-flex; align-items: center; gap: 0.4rem;
+    transition: color 0.25s;
+  }
+  .topbar-phone:hover { color: #FF8800; }
+  .topbar-phone-label {
+    color: #FF8800; font-weight: 500;
+    text-transform: uppercase; letter-spacing: 0.12em; font-size: 11px;
+  }
+  body.has-topbar { padding-top: 38px; }
+  body.has-topbar nav { top: 38px; }
+  @media (max-width: 900px) {
+    .topbar { padding: 0 1rem; gap: 0.9rem; font-size: 11px; justify-content: center; }
+    .topbar-phone-label { font-size: 10px; letter-spacing: 0.08em; }
+  }
+  nav { background: transparenttransparent#fff; padding: 18px 40px; display: flex; align-items: center; justify-content: space-between; box-shadow: 0 1px 0 rgba(0,0,0,0.06); position: sticky; top: 0; z-index: 100; }
+  .nav-logo img { height: 75px; display: block; }
+  .nav-links { display: flex; gap: 32px; list-style: none; }
+  .nav-links a { text-decoration: none; color: var(--dark); font-weight: 500; font-size: 15px; transition: color 0.2s; }
+  .nav-links a:hover { color: var(--orange); }
+  .nav-cta { background: var(--orange); color: #fff; padding: 12px 24px; border-radius: 4px; text-decoration: none; font-weight: 500; }
+  .nav-cta:hover { background: var(--orange-deep); }
+  .hero {
+    background: linear-gradient(180deg, var(--cream-1), #fff);
+    padding: 80px 40px 50px;
+    text-align: center;
+  }
+  .hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(36px, 5vw, 56px);
+    font-weight: 400;
+    line-height: 1.1;
+    margin-bottom: 12px;
+  }
+  .hero h1 em { color: var(--orange); font-style: italic; }
+  .hero p { color: #666; font-size: 16px; }
+  main {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 60px 40px 80px;
+  }
+  main h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+    font-weight: 400;
+    margin-top: 40px;
+    margin-bottom: 16px;
+    color: var(--dark);
+    border-bottom: 2px solid var(--orange);
+    padding-bottom: 8px;
+    display: inline-block;
+  }
+  main h3 {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    margin-top: 24px;
+    margin-bottom: 10px;
+    color: var(--orange-deep);
+  }
+  main p, main li { font-size: 15px; color: #333; margin-bottom: 14px; }
+  main ul { padding-left: 24px; margin-bottom: 14px; }
+  main strong { color: var(--dark); }
+  .last-update {
+    background: var(--cream-1);
+    padding: 16px 20px;
+    border-left: 4px solid var(--orange);
+    margin-bottom: 30px;
+    font-size: 14px;
+    color: #555;
+  }
+  .contact-box {
+    background: #f9f9f9;
+    padding: 20px 24px;
+    border-radius: 8px;
+    margin-top: 30px;
+  }
+  .contact-box a { color: var(--orange); text-decoration: none; }
+  .contact-box a:hover { text-decoration: underline; }
+  footer { background: var(--dark); color: #aaa; padding: 30px 40px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+  footer a { color: #aaa; text-decoration: none; font-size: 13px; }
+  footer a:hover { color: var(--orange); }
+  .footer-logo img { height: 50px; }
+  @media (max-width: 720px) {
+    nav { padding: 14px 18px; }
+    .nav-logo img { height: 56px; }
+    .nav-links { display: none; }
+    .hero { padding: 50px 20px 30px; }
+    main { padding: 40px 20px 60px; }
+  }
+
+nav.scrolled { background: rgba(255,255,255,0.97); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid rgba(0,0,0,0.06); box-shadow: 0 4px 30px rgba(0,0,0,0.06); }
+</style>
+<link rel="manifest" href="manifest.json">
+<style>
+/* Page loader (sync with index.html) */
+.loader { position: fixed; inset: 0; background: #FFF8E1; z-index: 9999; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.6rem; transition: opacity 0.6s ease, visibility 0.6s; }
+.loader.gone { opacity: 0; visibility: hidden; pointer-events: none; }
+.loader img { width: 110px; height: auto; opacity: 0.9; animation: loaderFade 1.4s ease-in-out infinite; }
+.loader-bar { width: 180px; height: 1px; background: rgba(0,0,0,0.1); overflow: hidden; position: relative; }
+.loader-bar::after { content: ''; position: absolute; inset: 0; background: #FF8800; transform: translateX(-100%); animation: loaderProgress 1.4s ease-in-out infinite; }
+@keyframes loaderFade { 0%,100% { opacity: 0.55; } 50% { opacity: 1; } }
+@keyframes loaderProgress { 0% { transform: translateX(-100%); } 50% { transform: translateX(0%); } 100% { transform: translateX(100%); } }
+</style>
+</head>
+<body class="has-topbar">
+<div class="loader" id="loader" aria-hidden="true"><img src="otto-logo-v4.png" alt=""><div class="loader-bar"></div></div>
+
+<div class="topbar">
+  <a href="tel:0765831614" class="topbar-phone">
+    <span class="topbar-phone-label">Timișoara:</span>
+    0765 831 614
+  </a>
+  <a href="tel:0730004094" class="topbar-phone">
+    <span class="topbar-phone-label">Arad:</span>
+    0730 004 094
+  </a>
+</div>
+
+<nav>
+  <a href="index.html" class="nav-logo">
+    <img src="otto-logo-v4.png" alt="OTTO" loading="lazy" decoding="async">
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Acasă</a></li>
+    <li><a href="furnizori.html">Furnizori</a></li>
+    <li><a href="catalog/index.html">Catalog</a></li>
+    <li><a href="culori.html">Culori</a></li>
+    <li><a href="fronturi.html">Fronturi</a></li>
+    <li><a href="formular-cote.html">Formular cote</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="contact.html" class="nav-cta">Solicită ofertă</a>
+</nav>
+
+<section class="hero">
+  <h1>Politica de <em>Confidențialitate</em></h1>
+  <p>Cum protejăm datele tale personale conform GDPR</p>
+</section>
+
+<main>
+  <div class="last-update">
+    <strong>Ultima actualizare:</strong> Mai 2026 · Conform Regulamentului (UE) 2016/679 (GDPR)
+  </div>
+
+  <h2>1. Cine suntem</h2>
+  <p>
+    <strong>SC OTTO SRL</strong> (denumită în continuare "OTTO" sau "Compania") cu sediul în Giarmata, Timiș, 
+    înregistrată la Registrul Comerțului sub nr. <strong>J35/2002/2006</strong>, având CUI <strong>RO18784768</strong>, 
+    este operatorul de date personale pentru informațiile colectate prin acest site.
+  </p>
+
+  <h2>2. Ce date colectăm</h2>
+  <h3>2.1 Date furnizate direct de tine</h3>
+  <ul>
+    <li><strong>Date de identificare:</strong> nume, prenume, denumire firmă</li>
+    <li><strong>Date de contact:</strong> adresă de email, număr de telefon, adresă livrare</li>
+    <li><strong>Date financiare:</strong> CUI/CIF firmă, IBAN (doar dacă alegi facturare cu transfer)</li>
+    <li><strong>Conținutul comunicării:</strong> mesajele transmise prin formularul de contact, formularul de cote, sau prin email</li>
+  </ul>
+  
+  <h3>2.2 Date colectate automat</h3>
+  <ul>
+    <li>Adresa IP, tipul de browser și sistem de operare</li>
+    <li>Paginile vizitate, durata vizitei și sursa de trafic</li>
+    <li>Cookie-uri tehnice esențiale pentru funcționarea site-ului</li>
+  </ul>
+
+  <h2>3. De ce le folosim</h2>
+  <ul>
+    <li>Procesarea cererilor de ofertă și a comenzilor</li>
+    <li>Comunicarea cu tine privind produsele și serviciile</li>
+    <li>Emiterea facturilor și îndeplinirea obligațiilor fiscale</li>
+    <li>Îmbunătățirea experienței pe site (analiză anonimizată)</li>
+    <li>Conformarea cu obligațiile legale ale Companiei</li>
+  </ul>
+
+  <h2>4. Temeiul legal al prelucrării</h2>
+  <p>Prelucrăm datele tale în baza:</p>
+  <ul>
+    <li><strong>Executării unui contract</strong> (art. 6(1)(b) GDPR) — pentru comenzi și oferte</li>
+    <li><strong>Obligațiilor legale</strong> (art. 6(1)(c) GDPR) — pentru emiterea facturilor și arhivare contabilă</li>
+    <li><strong>Interesului legitim</strong> (art. 6(1)(f) GDPR) — pentru securitate IT și analiză anonimă</li>
+    <li><strong>Consimțământului</strong> (art. 6(1)(a) GDPR) — pentru newsletter, dacă te abonezi</li>
+  </ul>
+
+  <h2>5. Cât timp păstrăm datele</h2>
+  <ul>
+    <li><strong>Facturi și documente contabile:</strong> 10 ani (cf. legislației fiscale)</li>
+    <li><strong>Date de cont client:</strong> pe durata relației comerciale + 3 ani</li>
+    <li><strong>Cereri de ofertă (fără concretizare):</strong> 6 luni</li>
+    <li><strong>Loguri server:</strong> 90 zile</li>
+  </ul>
+
+  <h2>6. Cu cine partajăm datele</h2>
+  <p>Datele tale pot fi partajate cu:</p>
+  <ul>
+    <li><strong>Furnizori de servicii:</strong> companii de curierat (Fan Courier, DPD, Cargus), procesatori de plăți</li>
+    <li><strong>Furnizori IT:</strong> găzduire site, mentenanță tehnică, sub acord de confidențialitate</li>
+    <li><strong>Autorități publice:</strong> doar la solicitare legală expresă (ANAF, instanțe)</li>
+  </ul>
+  <p><strong>Nu vindem și nu închiriem datele tale către terți pentru marketing.</strong></p>
+
+  <h2>7. Drepturile tale</h2>
+  <p>Conform GDPR, ai următoarele drepturi:</p>
+  <ul>
+    <li><strong>Dreptul de acces</strong> — să afli ce date stocăm despre tine</li>
+    <li><strong>Dreptul la rectificare</strong> — să corectezi date eronate</li>
+    <li><strong>Dreptul la ștergere</strong> ("right to be forgotten")</li>
+    <li><strong>Dreptul la restricționarea prelucrării</strong></li>
+    <li><strong>Dreptul la portabilitatea datelor</strong></li>
+    <li><strong>Dreptul de opoziție</strong> la prelucrare</li>
+    <li><strong>Dreptul de a-ți retrage consimțământul</strong> oricând</li>
+    <li><strong>Dreptul de a depune plângere</strong> la Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal (ANSPDCP)</li>
+  </ul>
+
+  <h2>8. Cookie-uri</h2>
+  <p>
+    Folosim doar <strong>cookie-uri tehnice esențiale</strong> pentru funcționarea site-ului 
+    (sesiune, preferințe de afișare). <strong>Nu folosim cookie-uri de tracking</strong>, 
+    nici cookie-uri publicitare de la terți.
+  </p>
+
+  <h2>9. Securitatea datelor</h2>
+  <p>
+    Aplicăm măsuri tehnice și organizatorice adecvate pentru protejarea datelor: 
+    conexiuni securizate HTTPS, parole criptate, acces restricționat la baze de date, 
+    backup-uri regulate, instruirea personalului privind protecția datelor.
+  </p>
+
+  <h2>10. Modificări ale acestei politici</h2>
+  <p>
+    Această politică poate fi actualizată periodic. Versiunea actuală este întotdeauna 
+    disponibilă pe această pagină, cu data ultimei modificări menționată mai sus.
+  </p>
+
+  <h2>11. Contact pentru întrebări GDPR</h2>
+  <div class="contact-box">
+    <p style="margin-bottom: 8px;"><strong>SC OTTO SRL</strong></p>
+    <p style="margin-bottom: 8px;">Email: <a href="mailto:otto.financiar@gmail.com">otto.financiar@gmail.com</a></p>
+    <p style="margin-bottom: 8px;">Telefon: <a href="tel:+40726887142">0726 887 142</a></p>
+    <p>Adresă: Str. Aristide Demetriade 1-5, Timișoara</p>
+  </div>
+</main>
+
+<style>
+  footer.site-footer {
+    background: #1A1A1A;
+    color: rgba(255,255,255,0.85);
+    padding: 4rem clamp(1.5rem, 6vw, 6rem) 2rem;
+    font-family: 'DM Sans', sans-serif;
+  }
+  footer.site-footer .footer-grid {
+    max-width: 1400px; margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1fr;
+    gap: 3rem;
+    padding-bottom: 3rem;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+  footer.site-footer .footer-brand img { height: 60px; width: auto; margin-bottom: 1.2rem; filter: brightness(0) invert(1); opacity: 0.95; }
+  footer.site-footer .footer-brand p { color: rgba(255,255,255,0.6); font-size: 0.9rem; line-height: 1.6; max-width: 320px; }
+  footer.site-footer .footer-col h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.05rem; font-weight: 400;
+    color: #fff;
+    margin-bottom: 1.2rem;
+  }
+  footer.site-footer .footer-col a {
+    display: block;
+    font-size: 0.88rem;
+    color: rgba(255,255,255,0.7);
+    text-decoration: none;
+    margin-bottom: 0.7rem;
+    transition: color 0.3s, padding-left 0.3s;
+  }
+  footer.site-footer .footer-col a:hover { color: #FF8800; padding-left: 6px; }
+  footer.site-footer .footer-bottom {
+    max-width: 1400px; margin: 0 auto;
+    padding-top: 2rem;
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 1rem;
+    color: rgba(255,255,255,0.5);
+    font-size: 0.78rem;
+  }
+  footer.site-footer .footer-socials { display: flex; gap: 0.8rem; }
+  footer.site-footer .footer-socials a {
+    width: 38px; height: 38px;
+    border: 1px solid rgba(255,255,255,0.18);
+    display: flex; align-items: center; justify-content: center;
+    transition: background 0.3s, border-color 0.3s;
+  }
+  footer.site-footer .footer-socials a:hover { background: #FF8800; border-color: #FF8800; }
+  footer.site-footer .footer-socials svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 1.5; color: #fff; }
+  footer.site-footer .footer-legal { display: flex; gap: 1.2rem; }
+  footer.site-footer .footer-legal a { color: rgba(255,255,255,0.5); text-decoration: none; transition: color 0.3s; }
+  footer.site-footer .footer-legal a:hover { color: #FF8800; }
+  @media (max-width: 900px) {
+    footer.site-footer .footer-grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
+  }
+  @media (max-width: 560px) {
+    footer.site-footer .footer-grid { grid-template-columns: 1fr; }
+    footer.site-footer .footer-bottom { flex-direction: column; text-align: center; }
+  }
+</style>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <img src="otto-logo-v4.png" alt="OTTO">
+      <p>SC OTTO SRL — Furnizor de materiale și accesorii premium pentru mobilier. 20 de ani de experiență, trei sedii regionale, 16 furnizori parteneri.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Companie</h4>
+      <a href="index.html">Acasă</a>
+      <a href="furnizori.html">Furnizori</a>
+      <a href="catalog/index.html">Catalog produse</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="footer-col">
+      <h4>Servicii</h4>
+      <a href="furnizori.html">Materiale</a>
+      <a href="catalog/index.html">Accesorii</a>
+      <a href="formular-cote.html">Debitare PAL/MDF</a>
+      <a href="contact.html">Consultanță</a>
+    </div>
+    <div class="footer-col">
+      <h4>Locații</h4>
+      <a href="tel:0765831614">Timișoara · 0765 831 614</a>
+      <a href="tel:0730004094">Arad · 0730 004 094</a>
+      <a href="mailto:otto.comenzi@gmail.com">otto.comenzi@gmail.com</a>
+      <a href="contact.html">Adrese complete</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div>© 2026 SC OTTO SRL · Excelența Mobilierului · CUI 18784768 · J35/2002/2006</div>
+    <div class="footer-socials">
+      <a href="https://www.facebook.com/scottosrl/" aria-label="Facebook" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+      </a>
+      <a href="https://www.instagram.com/ottosrltimisoara/" aria-label="Instagram" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+      </a>
+    </div>
+    <div class="footer-legal">
+      <a href="confidentialitate.html">Confidențialitate</a>
+      <a href="termeni.html">Termeni</a>
+    </div>
+  </div>
+</footer>
+
+
+
+<!-- COOKIE CONSENT BANNER -->
+<div id="cookieBanner" class="cookie-banner" style="display:none;" role="region" aria-label="Notificare cookie-uri">
+  <div class="cookie-content">
+    <p>
+      🍪 Site-ul nostru folosește doar <strong>cookie-uri tehnice esențiale</strong> pentru funcționarea corectă. 
+      Nu folosim cookie-uri de tracking sau publicitare. 
+      <a href="confidentialitate.html">Citește mai mult →</a>
+    </p>
+    <button type="button" class="cookie-btn" id="cookieAccept">Am înțeles</button>
+  </div>
+</div>
+<style>
+  .cookie-banner {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+    max-width: 540px;
+    margin-left: auto;
+    margin-right: auto;
+    background: #1A1A1A;
+    color: #fff;
+    padding: 18px 22px;
+    border-radius: 8px;
+    box-shadow: 0 12px 40px rgba(0,0,0,0.25);
+    z-index: 9999;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    animation: cookieSlide 0.4s ease-out;
+  }
+  @keyframes cookieSlide {
+    from { transform: translateY(60px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+  }
+  .cookie-content {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .cookie-content p { flex: 1; margin: 0; color: #ddd; min-width: 240px; }
+  .cookie-content a { color: #FFA033; text-decoration: underline; }
+  .cookie-content a:hover { color: #FF8800; }
+  .cookie-content strong { color: #fff; }
+  .cookie-btn {
+    background: #FF8800;
+    color: #fff;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background 0.2s;
+    white-space: nowrap;
+  }
+  .cookie-btn:hover { background: #E67500; }
+  @media (max-width: 480px) {
+    .cookie-banner { left: 10px; right: 10px; bottom: 10px; padding: 14px 16px; }
+    .cookie-content { flex-direction: column; align-items: stretch; }
+    .cookie-btn { width: 100%; }
+  }
+</style>
+<script>
+(function(){
+  if (typeof localStorage === 'undefined') return;
+  try {
+    if (!localStorage.getItem('otto_cookie_consent')) {
+      var banner = document.getElementById('cookieBanner');
+      if (banner) {
+        banner.style.display = 'block';
+        document.getElementById('cookieAccept').addEventListener('click', function(){
+          try { localStorage.setItem('otto_cookie_consent', '1'); } catch(e){}
+          banner.style.opacity = '0';
+          banner.style.transform = 'translateY(60px)';
+          banner.style.transition = 'all 0.3s';
+          setTimeout(function(){ banner.style.display = 'none'; }, 300);
+        });
+      }
+    }
+  } catch(e) {}
+})();
+</script>
+<!-- END COOKIE CONSENT BANNER -->
+
+
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function() {
+    navigator.serviceWorker.register('sw.js', { scope: '/' })
+      .catch(function() { /* silent fail */ });
+  });
+}
+</script>
+<script>(function(){var n=document.querySelector("nav");if(!n)return;function f(){n.classList.toggle("scrolled",window.scrollY>30)}f();window.addEventListener("scroll",f,{passive:true})})();</script>
+<script>
+(function(){
+  var loader = document.getElementById('loader');
+  if (!loader) return;
+  var hide = function(){ loader.classList.add('gone'); setTimeout(function(){ loader.remove(); }, 700); };
+  if (document.readyState === 'complete') hide();
+  else window.addEventListener('load', function(){ setTimeout(hide, 250); });
+  setTimeout(hide, 3500);
+})();
+</script>
+</body>
+</html>

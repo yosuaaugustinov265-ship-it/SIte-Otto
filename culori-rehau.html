@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="64x64" href="favicon-64.png">
+<link rel="icon" type="image/png" sizes="128x128" href="favicon-128.png">
+<link rel="apple-touch-icon" href="favicon-128.png">
+<link rel="shortcut icon" href="favicon.png">
+<title>REHAU - Decoruri si culori | OTTO</title>
+<meta name="description" content="101 decoruri REHAU disponibile prin OTTO Mobilier: Suprafețe smart glass RAUVISIO crystal Pure — uni-decoruri monocrome.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://otto.info.ro/culori-rehau.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="REHAU — Decoruri și culori | OTTO">
+<meta property="og:description" content="101 decoruri REHAU disponibile prin OTTO Mobilier.">
+<meta property="og:url" content="https://otto.info.ro/culori-rehau.html">
+<meta name="theme-color" content="#FF8800">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+:root {
+  --orange: #FF8800; --orange-deep: #E67500; --orange-light: #FFA033;
+  --cream-1: #F5E6BC; --cream-2: #FFF8E1;
+  --dark: #1A1A1A; --text: #1A1A1A; --text-soft: #4A4540; --text-mute: #8A8175;
+  --serif: 'Cormorant Garamond', Georgia, serif;
+  --sans: 'DM Sans', system-ui, sans-serif;
+  --ease: cubic-bezier(.2,.85,.3,1);
+}
+html { scroll-behavior: smooth; }
+body { font-family: var(--sans); background: #FFFFFF; color: var(--text); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+body.has-topbar { padding-top: 38px; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+button { font: inherit; cursor: pointer; background: none; border: none; color: inherit; }
+
+.topbar { position: fixed; top: 0; left: 0; right: 0; z-index: 99; background: var(--dark); color: rgba(255,255,255,0.85); height: 38px; padding: 0 clamp(1rem, 4vw, 4rem); display: flex; align-items: center; justify-content: flex-end; gap: 1.5rem; font-size: 13px; letter-spacing: 0.05em; border-bottom: 1px solid rgba(230,215,184,0.25); white-space: nowrap; }
+.topbar-phone { color: rgba(255,255,255,0.85); text-decoration: none; display: inline-flex; align-items: center; gap: 0.4rem; transition: color 0.25s; }
+.topbar-phone:hover { color: var(--orange-light); }
+.topbar-phone-label { color: var(--orange); font-weight: 500; text-transform: uppercase; letter-spacing: 0.14em; font-size: 11px; }
+.topbar-search-btn { display: inline-flex; align-items: center; gap: 0.5rem; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--orange); border: 1px solid rgba(255,136,0,0.4); padding: 5px 12px; text-decoration: none; transition: all 0.25s; }
+.topbar-search-btn:hover { background: rgba(255,136,0,0.12); border-color: var(--orange); }
+.topbar-search-btn svg { width: 13px; height: 13px; stroke: currentColor; fill: none; stroke-width: 2; }
+@media (max-width: 760px) {
+  .topbar { gap: 0.8rem; font-size: 11px; padding: 0 0.8rem; }
+  .topbar-phone-label { font-size: 10px; letter-spacing: 0.08em; }
+  .topbar-search-btn { padding: 4px 8px; font-size: 10px; }
+}
+
+nav.site-nav { position: fixed; top: 38px; left: 0; right: 0; z-index: 90; display: flex; align-items: center; justify-content: space-between; padding: 1.1rem clamp(1rem, 4vw, 4rem); background: #FFFFFF; border-bottom: 1px solid rgba(0,0,0,0.06); transition: padding 0.35s, background 0.4s var(--ease), box-shadow 0.35s, border-color 0.4s; }
+nav.site-nav.scrolled { padding: 0.7rem clamp(1rem, 4vw, 4rem); background: #FFFFFF; border-bottom-color: rgba(0,0,0,0.06); box-shadow: 0 4px 30px rgba(0,0,0,0.08); }
+.nav-logo { text-decoration: none; display: flex; align-items: center; }
+.nav-logo-img { height: 65px; width: auto; transition: height 0.35s; }
+nav.site-nav.scrolled .nav-logo-img { height: 52px; }
+.nav-links { display: flex; gap: 2rem; list-style: none; }
+.nav-links a { font-size: 0.78rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--text-soft); text-decoration: none; transition: color 0.3s; position: relative; }
+.nav-links a::after { content: ''; position: absolute; bottom: -6px; left: 0; width: 0; height: 1px; background: var(--orange); transition: width 0.4s var(--ease); }
+.nav-links a:hover, .nav-links a.active { color: var(--orange); }
+.nav-links a:hover::after, .nav-links a.active::after { width: 100%; }
+.nav-cta { font-size: 0.76rem; letter-spacing: 0.2em; text-transform: uppercase; color: #fff; background: var(--orange); padding: 0.85rem 1.7rem; text-decoration: none; transition: background 0.3s, transform 0.2s; }
+.nav-cta:hover { background: var(--orange-deep); transform: translateY(-1px); }
+.menu-toggle { display: none; width: 40px; height: 40px; flex-direction: column; align-items: center; justify-content: center; gap: 5px; }
+.menu-toggle span { display: block; width: 24px; height: 2px; background: var(--orange); transition: transform 0.35s, opacity 0.25s; }
+.menu-toggle.active span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.menu-toggle.active span:nth-child(2) { opacity: 0; }
+.menu-toggle.active span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+.mobile-menu { position: fixed; inset: 0; background: rgba(255,255,255,0.98); backdrop-filter: blur(20px); z-index: 100; padding: 6rem 2rem 2rem; display: none; flex-direction: column; overflow-y: auto; opacity: 0; pointer-events: none; transition: opacity 0.35s; }
+.mobile-menu.active { opacity: 1; pointer-events: auto; }
+.mobile-menu a { display: block; padding: 1.2rem 0; border-bottom: 1px solid rgba(255,136,0,0.15); font-size: 1.4rem; font-family: var(--serif); color: var(--text); text-decoration: none; }
+.mobile-menu a:hover, .mobile-menu a.active { color: var(--orange); padding-left: 0.5rem; }
+.mobile-menu-cta { margin-top: 2rem; text-align: center; padding: 1rem 2rem !important; background: var(--orange); color: #fff !important; border-bottom: none !important; text-transform: uppercase; letter-spacing: 0.18em; font-size: 0.85rem !important; font-family: var(--sans) !important; }
+@media (max-width: 900px) {
+  .nav-links, .nav-cta { display: none; }
+  .menu-toggle { display: flex; }
+  .mobile-menu { display: flex; }
+  nav.site-nav { padding: 0.7rem 1.2rem; }
+  .nav-logo-img { height: 48px; }
+}
+
+.breadcrumb { max-width: 1400px; margin: 0 auto; padding: 1.4rem clamp(1.5rem, 6vw, 6rem) 0.4rem; font-size: 13px; color: var(--text-mute); }
+.breadcrumb a { color: var(--text-mute); text-decoration: none; transition: color 0.25s; }
+.breadcrumb a:hover { color: var(--orange); }
+
+.supplier-hero { padding: 8rem clamp(1.5rem, 6vw, 6rem) 2.5rem; background: linear-gradient(180deg, var(--cream-1) 0%, var(--cream-2) 70%, #FFFFFF 100%); }
+.supplier-hero-inner { max-width: 1400px; margin: 0 auto; display: flex; align-items: center; gap: 3rem; }
+.supplier-hero-logo { width: 180px; height: 100px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; background: #fff; padding: 1rem 1.5rem; border-radius: 4px; box-shadow: 0 8px 24px rgba(0,0,0,0.05); }
+.supplier-hero-logo img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.supplier-hero-text h1 { font-family: var(--serif); font-size: clamp(2.2rem, 5vw, 3.8rem); font-weight: 300; line-height: 1.05; letter-spacing: -0.015em; margin-bottom: 0.5rem; }
+.supplier-hero-text h1 em { color: var(--orange); font-style: italic; }
+.supplier-hero-text p { color: var(--text-soft); font-size: 1.02rem; max-width: 580px; }
+.supplier-hero-text .count { font-family: var(--serif); font-style: italic; color: var(--orange-deep); font-size: 1.05rem; margin-top: 0.6rem; }
+@media (max-width: 700px) {
+  .supplier-hero-inner { flex-direction: column; align-items: flex-start; gap: 1.5rem; }
+  .supplier-hero-logo { width: 140px; height: 80px; }
+}
+
+.controls { max-width: 1400px; margin: 0 auto; padding: 2rem clamp(1.5rem, 6vw, 6rem) 0; display: flex; gap: 1.5rem; align-items: center; flex-wrap: wrap; }
+.search-wrap { flex: 1; min-width: 280px; position: relative; }
+.search-wrap input { width: 100%; padding: 0.85rem 1.2rem 0.85rem 2.7rem; background: #fff; border: 1px solid rgba(0,0,0,0.1); font-family: var(--sans); font-size: 0.95rem; border-radius: 50px; transition: border-color 0.3s, box-shadow 0.3s; }
+.search-wrap input:focus { outline: none; border-color: var(--orange); box-shadow: 0 6px 25px rgba(255,136,0,0.12); }
+.search-wrap svg { position: absolute; left: 1rem; top: 50%; transform: translateY(-50%); width: 16px; height: 16px; color: var(--text-mute); stroke: currentColor; fill: none; stroke-width: 2; }
+
+.cat-tabs { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.cat-tab { padding: 0.5rem 1.1rem; font-size: 0.78rem; letter-spacing: 0.05em; border: 1px solid rgba(0,0,0,0.12); border-radius: 50px; background: #fff; color: var(--text-soft); transition: all 0.25s; display: inline-flex; align-items: center; gap: 0.4rem; }
+.cat-tab:hover { border-color: var(--orange); color: var(--orange); }
+.cat-tab.active { background: var(--dark); color: #fff; border-color: var(--dark); }
+.cat-tab span { font-size: 0.7rem; color: var(--orange); font-weight: 500; }
+.cat-tab.active span { color: var(--orange-light); }
+
+.color-grid { max-width: 1400px; margin: 2.5rem auto 5rem; padding: 0 clamp(1.5rem, 6vw, 6rem); display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 1rem; }
+.color-card { position: relative; display: flex; flex-direction: column; background: #fff; border: 1px solid rgba(0,0,0,0.06); border-radius: 4px; overflow: hidden; text-decoration: none; color: var(--text); transition: transform 0.3s var(--ease), box-shadow 0.3s, border-color 0.3s; }
+.color-card:hover { transform: translateY(-3px); box-shadow: 0 10px 30px rgba(0,0,0,0.12); border-color: rgba(255,136,0,0.3); }
+.color-card.hidden { display: none; }
+.color-swatch { aspect-ratio: 1; background: #FAFAF8; overflow: hidden; position: relative; }
+.color-swatch img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s var(--ease); }
+.color-card:hover .color-swatch img { transform: scale(1.05); }
+.color-info { padding: 0.8rem 0.9rem 1rem; }
+.color-name { font-family: var(--serif); font-size: 0.98rem; line-height: 1.3; font-weight: 400; margin-bottom: 0.3rem; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.color-code { font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-mute); }
+
+.pagination-wrap { max-width: 1400px; margin: 0 auto 4rem; padding: 1.5rem clamp(1.5rem, 6vw, 6rem); display: flex; justify-content: center; align-items: center; gap: 0.4rem; flex-wrap: wrap; }
+.pag-btn { min-width: 40px; height: 40px; padding: 0 0.8rem; border: 1px solid rgba(0,0,0,0.12); background: #fff; color: var(--text); font-size: 0.88rem; border-radius: 50px; transition: all 0.25s; display: inline-flex; align-items: center; justify-content: center; gap: 0.4rem; }
+.pag-btn:hover:not(:disabled) { border-color: var(--orange); color: var(--orange); }
+.pag-btn.active { background: var(--dark); color: #fff; border-color: var(--dark); cursor: default; }
+.pag-btn:disabled { opacity: 0.35; cursor: not-allowed; }
+.pag-btn svg { width: 14px; height: 14px; stroke: currentColor; fill: none; stroke-width: 2; }
+.pag-info { font-size: 0.85rem; color: var(--text-mute); margin: 0 1rem; letter-spacing: 0.04em; }
+.pag-ellipsis { color: var(--text-mute); padding: 0 0.3rem; }
+
+.no-results { text-align: center; padding: 4rem 1rem; color: var(--text-mute); display: none; }
+@media (max-width: 700px) {
+  .color-grid { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 0.8rem; }
+}
+
+footer.site-footer { background: #1A1A1A; color: rgba(255,255,255,0.85); padding: 4rem clamp(1.5rem, 6vw, 6rem) 0; font-family: 'DM Sans', system-ui, sans-serif; }
+footer.site-footer .footer-grid { max-width: 1400px; margin: 0 auto; display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 3rem; padding-bottom: 5rem; border-bottom: 1px solid rgba(255,255,255,0.1); }
+footer.site-footer .footer-brand img { height: 60px; width: auto; margin-bottom: 1.2rem; filter: brightness(0) invert(1); opacity: 0.95; }
+footer.site-footer .footer-brand p { color: rgba(255,255,255,0.6); font-size: 0.9rem; line-height: 1.6; max-width: 320px; }
+footer.site-footer .footer-col h4 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.05rem; font-weight: 400; color: #fff; margin-bottom: 1.2rem; }
+footer.site-footer .footer-col a { display: block; font-size: 0.88rem; color: rgba(255,255,255,0.7); text-decoration: none; margin-bottom: 0.7rem; transition: color 0.3s, padding-left 0.3s; }
+footer.site-footer .footer-col a:hover { color: #FF8800; padding-left: 6px; }
+footer.site-footer .footer-bottom { max-width: 1400px; margin: 2rem auto 0; padding: 4rem 0 1.5rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; color: rgba(255,255,255,0.5); font-size: 0.78rem; }
+footer.site-footer .footer-socials { display: flex; gap: 0.8rem; }
+footer.site-footer .footer-socials a { width: 38px; height: 38px; border: 1px solid rgba(255,255,255,0.18); display: flex; align-items: center; justify-content: center; transition: background 0.3s, border-color 0.3s; }
+footer.site-footer .footer-socials a:hover { background: #FF8800; border-color: #FF8800; }
+footer.site-footer .footer-socials svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 1.5; color: #fff; }
+footer.site-footer .footer-legal { display: flex; gap: 1.2rem; }
+footer.site-footer .footer-legal a { color: rgba(255,255,255,0.5); text-decoration: none; transition: color 0.3s; }
+footer.site-footer .footer-legal a:hover { color: #FF8800; }
+@media (max-width: 900px) { footer.site-footer .footer-grid { grid-template-columns: 1fr 1fr; gap: 2rem; } }
+@media (max-width: 560px) { footer.site-footer .footer-grid { grid-template-columns: 1fr; } footer.site-footer .footer-bottom { flex-direction: column; text-align: center; } }
+</style>
+<style>
+/* Page loader (sync with index.html) */
+.loader { position: fixed; inset: 0; background: #FFF8E1; z-index: 9999; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.6rem; transition: opacity 0.6s ease, visibility 0.6s; }
+.loader.gone { opacity: 0; visibility: hidden; pointer-events: none; }
+.loader img { width: 110px; height: auto; opacity: 0.9; animation: loaderFade 1.4s ease-in-out infinite; }
+.loader-bar { width: 180px; height: 1px; background: rgba(0,0,0,0.1); overflow: hidden; position: relative; }
+.loader-bar::after { content: ''; position: absolute; inset: 0; background: #FF8800; transform: translateX(-100%); animation: loaderProgress 1.4s ease-in-out infinite; }
+@keyframes loaderFade { 0%,100% { opacity: 0.55; } 50% { opacity: 1; } }
+@keyframes loaderProgress { 0% { transform: translateX(-100%); } 50% { transform: translateX(0%); } 100% { transform: translateX(100%); } }
+</style>
+</head>
+<body class="has-topbar">
+<div class="loader" id="loader" aria-hidden="true"><img src="otto-logo-v4.png" alt=""><div class="loader-bar"></div></div>
+<div class="topbar">
+  <a href="tel:0765831614" class="topbar-phone"><span class="topbar-phone-label">Timișoara:</span> 0765 831 614</a>
+  <a href="tel:0730004094" class="topbar-phone"><span class="topbar-phone-label">Arad:</span> 0730 004 094</a>
+  <a href="catalog/index.html" class="topbar-search-btn"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg> Caută</a>
+</div>
+<nav class="site-nav" id="mainNav">
+  <a href="index.html" class="nav-logo"><img src="otto-logo-v4.png" alt="OTTO" class="nav-logo-img"></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Acasă</a></li>
+    <li><a href="furnizori.html">Furnizori</a></li>
+    <li><a href="catalog/index.html">Catalog</a></li>
+    <li><a href="culori.html" class="active">Culori</a></li>
+    <li><a href="fronturi.html">Fronturi</a></li>
+    <li><a href="formular-cote.html">Formular cote</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="contact.html" class="nav-cta">Solicită ofertă</a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Meniu" aria-expanded="false"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <a href="index.html">Acasă</a>
+  <a href="furnizori.html">Furnizori</a>
+  <a href="catalog/index.html">Catalog</a>
+  <a href="culori.html" class="active">Culori</a>
+  <a href="fronturi.html">Fronturi</a>
+  <a href="formular-cote.html">Formular cote</a>
+  <a href="contact.html">Contact</a>
+  <a href="contact.html" class="mobile-menu-cta">Solicită ofertă</a>
+</div>
+<main>
+<section class="supplier-hero">
+  <div class="supplier-hero-inner">
+    <div class="supplier-hero-logo"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTAwIiBoZWlnaHQ9IjI1MDAiIHZpZXdCb3g9IjAgMCAxOTIuNzU2IDE5Mi43NTYiPjxnIGZpbGwtcnVsZT0iZXZlbm9kZCIgY2xpcC1ydWxlPSJldmVub2RkIj48cGF0aCBkPSJNMjIuNTM0IDEwMC4yMjd2MjAuNjk5SDguNTA0VjcxLjQ0OWgyNC45MDVjNi4wMjMgMCA4LjE3NCA1LjgzMiA4LjE3NCA5LjEzdjEwLjMyNmMwIDIuNzI1LTIuMTUxIDQuNDQ2LTMuNzI4IDQuNzMyIDMuODcyLjcxNyA0LjAxNSAzLjI5OCA0LjAxNSA2LjAyM3YxOS4wNzRIMjcuNjcydi0xNy4yMWMwLTMuMDEyLTEuNDM0LTMuNDQxLTMuNzI5LTMuNDQxbC0xLjQwOS4xNDR6bTAtMjAuMjd2MTEuODA4cy42OTMuMTQzIDIuMTI3IDBjMS40MzQtLjE0NCAzLjAxMS0yLjU4MiAyLjg2OC02LjAyMy0uMTQ0LTMuNDQyLS44NjEtNS43ODUtMi4yOTQtNS43ODVoLTIuNzAxek05My42NjUgNzEuNDQ5djIwLjQ1OWgtNS4xODZWNzEuNDQ5SDc0LjQ0OHY0OS40NzdoMTQuMDMxdi0yMC42OTloNS4xODZ2MjAuNjk5aDE0LjAzVjcxLjQ0OWgtMTQuMDN6TTExOC43MzggNzEuNDQ5aDI3LjI0OHY0OS40NzdoLTE0LjAzMXYtMjAuNjk5aC01LjE4NnYyMC42OTloLTE0LjAzMXYtNDAuOTJjMC0yLjU4Mi43MjUtOC41NTcgNi04LjU1N3ptOC4wMzIgMTIuNTcydjcuODg3aDUuMTg2VjgwLjI5MmMtLjAwMSAwLTUuMTg2LTEuNTc3LTUuMTg2IDMuNzI5ek02OS45NzkgMTEyLjU2aC05LjIwM3YtMTIuMzMzaDkuMjAzdi04LjMxOWgtOS4yMDNWNzkuNzY3aDkuMjAzdi04LjMxOEg0Ni43NDZ2NDkuNDc3aDE0LjAzdi0uMDQ5aDkuMjAzdi04LjMxN3pNMTUxLjAyOSAxMDkuODM1VjcxLjQ0OWgxNC4wMjl2MzcuNjY5cy0uMjg3IDQuMDE1IDIuNTgyIDQuMDE1YzIuODY3IDAgMi41OC00LjAxNSAyLjU4LTQuMDE1VjcxLjQ0OWgxNC4wMzF2MzguMzg2YzAgMTAuNzU2LTQuODUyIDExLjQ3My0xNi42MTEgMTEuNDczcy0xNi42MTEtMS4wMDQtMTYuNjExLTExLjQ3M3ptMjIuMTc4LTMyLjM0OGMwIDIuMjgxIDEuODI0IDMuOTg5IDQgMy45ODlhMy45NTQgMy45NTQgMCAwIDAgMy45NzctMy45ODljMC0yLjIzOC0xLjgxMi0zLjk0NS0zLjk3Ny0zLjk0NS0yLjE3NiAwLTQgMS43MDctNCAzLjk0NXptLjcyMSAwYzAtMS44OTggMS40MjItMy4zNjIgMy4yNzktMy4zNjIgMS44MzQgMCAzLjI1NiAxLjQ2NCAzLjI1NiAzLjM2MiAwIDEuOTQyLTEuNDIyIDMuNDA2LTMuMjU2IDMuNDA2LTEuODU3LjAwMS0zLjI3OS0xLjQ2My0zLjI3OS0zLjQwNnptMS43MyAyLjMzNWguNzIxdi0xLjk5NmguNzY0bDEuMjY0IDEuOTk2aC43NzNsLTEuMzI2LTIuMDQ4Yy42ODktLjA3NCAxLjIxOS0uNDI0IDEuMjE5LTEuMjYyIDAtLjg5Mi0uNTItMS4zMjctMS42MjMtMS4zMjdoLTEuNzkxdjQuNjM3aC0uMDAxem0uNzIxLTQuMDUzaC45NTVjLjQ4OCAwIDEuMDE4LjA5NyAxLjAxOC43MTEgMCAuNzMyLS41ODIuNzY0LTEuMjE5Ljc2NGgtLjc1NHYtMS40NzV6IiBmaWxsPSIjMmEyYTJhIi8+PC9nPjwvc3ZnPg==" alt="REHAU"></div>
+    <div class="supplier-hero-text">
+      <h1>Decoruri <em>REHAU</em></h1>
+      <p>Suprafețe smart glass RAUVISIO crystal Pure — uni-decoruri monocrome.</p>
+      <p class="count">101 decoruri disponibile</p>
+    </div>
+  </div>
+</section>
+
+<div class="breadcrumb">
+  <a href="index.html">Acasă</a> › <a href="culori.html">Culori</a> › <span style="color:var(--text);">REHAU</span>
+</div>
+
+<div class="controls">
+  <div class="search-wrap">
+    <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+    <input type="search" id="searchInput" placeholder="Caută după nume sau cod...">
+  </div>
+  <div class="cat-tabs">
+    <button class="cat-tab active" data-cat="all">Toate <span>101</span></button>
+    <button class="cat-tab" data-cat="RAUVISIO surfaces — RAUVISIO brilliant SR">RAUVISIO surfaces — RAUVISIO brilliant SR <span>30</span></button>
+    <button class="cat-tab" data-cat="RAUVISIO surfaces — RAUVISIO fino">RAUVISIO surfaces — RAUVISIO fino <span>20</span></button>
+    <button class="cat-tab" data-cat="RAUVISIO surfaces — RAUVISIO brilliant noble matt">RAUVISIO surfaces — RAUVISIO brilliant noble matt <span>15</span></button>
+    <button class="cat-tab" data-cat="RAUVISIO crystal Pure — Standard / Zeitlose Uni-Dekore">RAUVISIO crystal Pure — Standard / Zeitlose Uni-Dekore <span>14</span></button>
+    <button class="cat-tab" data-cat="RAUVISIO crystal Pure — Bespoke / Individuelle Farbeinstellungen">RAUVISIO crystal Pure — Bespoke / Individuelle Farbeinstellungen <span>12</span></button>
+    <button class="cat-tab" data-cat="RAUVISIO surfaces — RAUVISIO crystal Deep">RAUVISIO surfaces — RAUVISIO crystal Deep <span>10</span></button>
+  </div>
+</div>
+
+<div class="color-grid">
+<a href="culori-detalii/rehau-v2778.html" class="color-card" data-cat="RAUVISIO crystal Pure — Standard / Zeitlose Uni-Dekore"><div class="color-swatch"><img src="images/external/interior.rehau.com/f4e74a249b74e981.jpg" alt="Bianco" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Bianco</div><div class="color-code">V2778 &middot; RAUVISIO crystal Pure — Standard / Zeitlose Uni-Dekore</div></div></a>
+<a href="culori-detalii/rehau-1696l.html" class="color-card" data-cat="RAUVISIO crystal Pure — Standard / Zeitlose Uni-Dekore"><div class="color-swatch"><img src="images/external/interior.rehau.com/f4e74a249b74e981.jpg" alt="Bianco" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Bianco</div><div class="color-code">1696L &middot; RAUVISIO crystal Pure — Standard / Zeitlose Uni-Dekore</div></div></a>
+<a href="culori-detalii/rehau-1910l.html" class="color-card" data-cat="RAUVISIO crystal Pure — Standard / Zeitlose Uni-Dekore"><div class="color-swatch"><img src="images/external/interior.rehau.com/89871d0bb13336cf.jpg" alt="Nebbia" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Nebbia</div><div class="color-code">1910L &middot; RAUVISIO crystal Pure — Standard / Zeitlose Uni-Dekore</div></div></a>
+<a href="culori-detalii/rehau-1911l.html" class="color-card" data-cat="RAUVISIO crystal Pure — Standard / Zeitlose Uni-Dekore"><div class="color-swatch"><img src="images/external/interior.rehau.com/89871d0bb13336cf.jpg" alt="Nebbia" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Nebbia</div><div class="color-code">1911L &middot; RAUVISIO crystal Pure — Standard / Zeitlose Uni-Dekore</div></div></a>
+<a href="culori-detalii/rehau-2106l.html" class="color-card" data-cat="RAUVISIO crystal Pure — Standard / Zeitlose Uni-Dekore"><div class="color-swatch"><img src="images/external/interior.rehau.com/de1437a502e2c360.jpg" alt="Grafite" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Grafite</div><div class="color-code">2106L &middot; RAUVISIO crystal Pure — Standard / Zeitlose Uni-Dekore</div></div></a>
+<a href="culori-detalii/rehau-2108l.html" class="color-card" data-cat="RAUVISIO crystal Pure — Standard / Zeitlose Uni-Dekore"><div class="color-swatch"><img src="images/external/interior.rehau.com/de1437a502e2c360.jpg" alt="Grafite" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Grafite</div><div class="color-code">2108L &middot; RAUVISIO crystal Pure — Standard / Zeitlose Uni-Dekore</div></div></a>
+<a href="culori-detalii/rehau-2015l.html" class="color-card" data-cat="RAUVISIO crystal Pure — Standard / Zeitlose Uni-Dekore"><div class="color-swatch"><img src="images/external/interior.rehau.com/f9827ddca225bd72.jpg" alt="Piano" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Piano</div><div class="color-code">2015L &middot; RAUVISIO crystal Pure — Standard / Zeitlose Uni-Dekore</div></div></a>
+<a href="culori-detalii/rehau-2016l.html" class="color-card" data-cat="RAUVISIO crystal Pure — Standard / Zeitlose Uni-Dekore"><div class="color-swatch"><img src="images/external/interior.rehau.com/f9827ddca225bd72.jpg" alt="Piano" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Piano</div><div class="color-code">2016L &middot; RAUVISIO crystal Pure — Standard / Zeitlose Uni-Dekore</div></div></a>
+<a href="culori-detalii/rehau-v2892.html" class="color-card" data-cat="RAUVISIO crystal Pure — Standard / Zeitlose Uni-Dekore"><div class="color-swatch"><img src="images/external/interior.rehau.com/58e794cd4b124d5c.jpg" alt="Perla" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Perla</div><div class="color-code">V2892 &middot; RAUVISIO crystal Pure — Standard / Zeitlose Uni-Dekore</div></div></a>
+<a href="culori-detalii/rehau-1697l.html" class="color-card" data-cat="RAUVISIO crystal Pure — Standard / Zeitlose Uni-Dekore"><div class="color-swatch"><img src="images/external/interior.rehau.com/58e794cd4b124d5c.jpg" alt="Perla" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Perla</div><div class="color-code">1697L &middot; RAUVISIO crystal Pure — Standard / Zeitlose Uni-Dekore</div></div></a>
+<a href="culori-detalii/rehau-1687l.html" class="color-card" data-cat="RAUVISIO crystal Pure — Standard / Zeitlose Uni-Dekore"><div class="color-swatch"><img src="images/external/interior.rehau.com/03606000d7d3b68c.jpg" alt="Sabbia" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Sabbia</div><div class="color-code">1687L &middot; RAUVISIO crystal Pure — Standard / Zeitlose Uni-Dekore</div></div></a>
+<a href="culori-detalii/rehau-1703l.html" class="color-card" data-cat="RAUVISIO crystal Pure — Standard / Zeitlose Uni-Dekore"><div class="color-swatch"><img src="images/external/interior.rehau.com/03606000d7d3b68c.jpg" alt="Sabbia" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Sabbia</div><div class="color-code">1703L &middot; RAUVISIO crystal Pure — Standard / Zeitlose Uni-Dekore</div></div></a>
+<a href="culori-detalii/rehau-1686l.html" class="color-card" data-cat="RAUVISIO crystal Pure — Standard / Zeitlose Uni-Dekore"><div class="color-swatch"><img src="images/external/interior.rehau.com/4c489cefdaaf39b3.jpg" alt="Fumo" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Fumo</div><div class="color-code">1686L &middot; RAUVISIO crystal Pure — Standard / Zeitlose Uni-Dekore</div></div></a>
+<a href="culori-detalii/rehau-1702l.html" class="color-card" data-cat="RAUVISIO crystal Pure — Standard / Zeitlose Uni-Dekore"><div class="color-swatch"><img src="images/external/interior.rehau.com/4c489cefdaaf39b3.jpg" alt="Fumo" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Fumo</div><div class="color-code">1702L &middot; RAUVISIO crystal Pure — Standard / Zeitlose Uni-Dekore</div></div></a>
+<a href="culori-detalii/rehau-73703.html" class="color-card" data-cat="RAUVISIO crystal Pure — Bespoke / Individuelle Farbeinstellungen"><div class="color-swatch"><img src="images/external/interior.rehau.com/d9b6b307099d9ddf.jpg" alt="Magnolia" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Magnolia</div><div class="color-code">73703 &middot; RAUVISIO crystal Pure — Bespoke / Individuelle Farbeinstellungen</div></div></a>
+<a href="culori-detalii/rehau-1698l.html" class="color-card" data-cat="RAUVISIO crystal Pure — Bespoke / Individuelle Farbeinstellungen"><div class="color-swatch"><img src="images/external/interior.rehau.com/d9b6b307099d9ddf.jpg" alt="Magnolia" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Magnolia</div><div class="color-code">1698L &middot; RAUVISIO crystal Pure — Bespoke / Individuelle Farbeinstellungen</div></div></a>
+<a href="culori-detalii/rehau-3201l.html" class="color-card" data-cat="RAUVISIO crystal Pure — Bespoke / Individuelle Farbeinstellungen"><div class="color-swatch"><img src="images/external/interior.rehau.com/0f65076dbcfe37e7.jpg" alt="Alba" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Alba</div><div class="color-code">3201L &middot; RAUVISIO crystal Pure — Bespoke / Individuelle Farbeinstellungen</div></div></a>
+<a href="culori-detalii/rehau-3206l.html" class="color-card" data-cat="RAUVISIO crystal Pure — Bespoke / Individuelle Farbeinstellungen"><div class="color-swatch"><img src="images/external/interior.rehau.com/0f65076dbcfe37e7.jpg" alt="Alba" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Alba</div><div class="color-code">3206L &middot; RAUVISIO crystal Pure — Bespoke / Individuelle Farbeinstellungen</div></div></a>
+<a href="culori-detalii/rehau-3202l.html" class="color-card" data-cat="RAUVISIO crystal Pure — Bespoke / Individuelle Farbeinstellungen"><div class="color-swatch"><img src="images/external/interior.rehau.com/5a11b8c4b311a8ba.jpg" alt="Duna" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Duna</div><div class="color-code">3202L &middot; RAUVISIO crystal Pure — Bespoke / Individuelle Farbeinstellungen</div></div></a>
+<a href="culori-detalii/rehau-3207l.html" class="color-card" data-cat="RAUVISIO crystal Pure — Bespoke / Individuelle Farbeinstellungen"><div class="color-swatch"><img src="images/external/interior.rehau.com/5a11b8c4b311a8ba.jpg" alt="Duna" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Duna</div><div class="color-code">3207L &middot; RAUVISIO crystal Pure — Bespoke / Individuelle Farbeinstellungen</div></div></a>
+<a href="culori-detalii/rehau-3200l.html" class="color-card" data-cat="RAUVISIO crystal Pure — Bespoke / Individuelle Farbeinstellungen"><div class="color-swatch"><img src="images/external/interior.rehau.com/e86a2d0b3adc2e48.jpg" alt="Onda" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Onda</div><div class="color-code">3200L &middot; RAUVISIO crystal Pure — Bespoke / Individuelle Farbeinstellungen</div></div></a>
+<a href="culori-detalii/rehau-3205l.html" class="color-card" data-cat="RAUVISIO crystal Pure — Bespoke / Individuelle Farbeinstellungen"><div class="color-swatch"><img src="images/external/interior.rehau.com/e86a2d0b3adc2e48.jpg" alt="Onda" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Onda</div><div class="color-code">3205L &middot; RAUVISIO crystal Pure — Bespoke / Individuelle Farbeinstellungen</div></div></a>
+<a href="culori-detalii/rehau-3199l.html" class="color-card" data-cat="RAUVISIO crystal Pure — Bespoke / Individuelle Farbeinstellungen"><div class="color-swatch"><img src="images/external/interior.rehau.com/7d8a70d21c662ea1.jpg" alt="Nuvola" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Nuvola</div><div class="color-code">3199L &middot; RAUVISIO crystal Pure — Bespoke / Individuelle Farbeinstellungen</div></div></a>
+<a href="culori-detalii/rehau-3204l.html" class="color-card" data-cat="RAUVISIO crystal Pure — Bespoke / Individuelle Farbeinstellungen"><div class="color-swatch"><img src="images/external/interior.rehau.com/7d8a70d21c662ea1.jpg" alt="Nuvola" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Nuvola</div><div class="color-code">3204L &middot; RAUVISIO crystal Pure — Bespoke / Individuelle Farbeinstellungen</div></div></a>
+<a href="culori-detalii/rehau-3203l.html" class="color-card" data-cat="RAUVISIO crystal Pure — Bespoke / Individuelle Farbeinstellungen"><div class="color-swatch"><img src="images/external/interior.rehau.com/87abd4d7ce6c321a.jpg" alt="Salvia" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Salvia</div><div class="color-code">3203L &middot; RAUVISIO crystal Pure — Bespoke / Individuelle Farbeinstellungen</div></div></a>
+<a href="culori-detalii/rehau-3208l.html" class="color-card" data-cat="RAUVISIO crystal Pure — Bespoke / Individuelle Farbeinstellungen"><div class="color-swatch"><img src="images/external/interior.rehau.com/87abd4d7ce6c321a.jpg" alt="Salvia" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Salvia</div><div class="color-code">3208L &middot; RAUVISIO crystal Pure — Bespoke / Individuelle Farbeinstellungen</div></div></a>
+<a href="culori-detalii/rehau-2454l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant noble matt"><div class="color-swatch"><img src="images/external/interior.rehau.com/f4357983f9e678a3.jpg" alt="High Low" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">High Low</div><div class="color-code">2454L &middot; RAUVISIO surfaces — RAUVISIO brilliant noble matt</div></div></a>
+<a href="culori-detalii/rehau-2457l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant noble matt"><div class="color-swatch"><img src="images/external/interior.rehau.com/5831e974ffd41905.jpg" alt="Smoke Stack" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Smoke Stack</div><div class="color-code">2457L &middot; RAUVISIO surfaces — RAUVISIO brilliant noble matt</div></div></a>
+<a href="culori-detalii/rehau-2459l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant noble matt"><div class="color-swatch"><img src="images/external/interior.rehau.com/33ac68a75f3afa6c.jpg" alt="Gaslit Alley" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Gaslit Alley</div><div class="color-code">2459L &middot; RAUVISIO surfaces — RAUVISIO brilliant noble matt</div></div></a>
+<a href="culori-detalii/rehau-2461l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant noble matt"><div class="color-swatch"><img src="images/external/interior.rehau.com/3c3fa8ef83528e48.jpg" alt="After Dark" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">After Dark</div><div class="color-code">2461L &middot; RAUVISIO surfaces — RAUVISIO brilliant noble matt</div></div></a>
+<a href="culori-detalii/rehau-2453l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant noble matt"><div class="color-swatch"><img src="images/external/interior.rehau.com/85075726506bbfd5.jpg" alt="Casa Blanca" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Casa Blanca</div><div class="color-code">2453L &middot; RAUVISIO surfaces — RAUVISIO brilliant noble matt</div></div></a>
+<a href="culori-detalii/rehau-2455l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant noble matt"><div class="color-swatch"><img src="images/external/interior.rehau.com/0a50ef1469ab7885.jpg" alt="Capital Starlit" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Capital Starlit</div><div class="color-code">2455L &middot; RAUVISIO surfaces — RAUVISIO brilliant noble matt</div></div></a>
+<a href="culori-detalii/rehau-2464l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant noble matt"><div class="color-swatch"><img src="images/external/interior.rehau.com/8e9ff0069d380f4a.jpg" alt="Boxcar Blonde" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Boxcar Blonde</div><div class="color-code">2464L &middot; RAUVISIO surfaces — RAUVISIO brilliant noble matt</div></div></a>
+<a href="culori-detalii/rehau-2740l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant noble matt"><div class="color-swatch"><img src="images/external/interior.rehau.com/7006d9ad7fbe521e.jpg" alt="Nutmeg Brown" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Nutmeg Brown</div><div class="color-code">2740L &middot; RAUVISIO surfaces — RAUVISIO brilliant noble matt</div></div></a>
+<a href="culori-detalii/rehau-2463l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant noble matt"><div class="color-swatch"><img src="images/external/interior.rehau.com/36313900972f7a0f.jpg" alt="Maltese Mist" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Maltese Mist</div><div class="color-code">2463L &middot; RAUVISIO surfaces — RAUVISIO brilliant noble matt</div></div></a>
+<a href="culori-detalii/rehau-2456l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant noble matt"><div class="color-swatch"><img src="images/external/interior.rehau.com/5221c380dd4baa7c.jpg" alt="Silver Lake" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Silver Lake</div><div class="color-code">2456L &middot; RAUVISIO surfaces — RAUVISIO brilliant noble matt</div></div></a>
+<a href="culori-detalii/rehau-2458l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant noble matt"><div class="color-swatch"><img src="images/external/interior.rehau.com/58cb79f5c259e682.jpg" alt="Trench Coat" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Trench Coat</div><div class="color-code">2458L &middot; RAUVISIO surfaces — RAUVISIO brilliant noble matt</div></div></a>
+<a href="culori-detalii/rehau-2736l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant noble matt"><div class="color-swatch"><img src="images/external/interior.rehau.com/c2c61596d3a4fda2.jpg" alt="Pepper Grey" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Pepper Grey</div><div class="color-code">2736L &middot; RAUVISIO surfaces — RAUVISIO brilliant noble matt</div></div></a>
+<a href="culori-detalii/rehau-2741l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant noble matt"><div class="color-swatch"><img src="images/external/interior.rehau.com/6966d619e0a1c30c.jpg" alt="Vanilla Cream" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Vanilla Cream</div><div class="color-code">2741L &middot; RAUVISIO surfaces — RAUVISIO brilliant noble matt</div></div></a>
+<a href="culori-detalii/rehau-2738l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant noble matt"><div class="color-swatch"><img src="images/external/interior.rehau.com/62be0c903a8093d9.jpg" alt="Summer Breeze" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Summer Breeze</div><div class="color-code">2738L &middot; RAUVISIO surfaces — RAUVISIO brilliant noble matt</div></div></a>
+<a href="culori-detalii/rehau-2739l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant noble matt"><div class="color-swatch"><img src="images/external/interior.rehau.com/a00863940e6c1d02.jpg" alt="Mint Cloud" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Mint Cloud</div><div class="color-code">2739L &middot; RAUVISIO surfaces — RAUVISIO brilliant noble matt</div></div></a>
+<a href="culori-detalii/rehau-1644l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant SR"><div class="color-swatch"><img src="images/external/interior.rehau.com/783b267dddfa6ef6.jpg" alt="Neve" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Neve</div><div class="color-code">1644L &middot; RAUVISIO surfaces — RAUVISIO brilliant SR</div></div></a>
+<a href="culori-detalii/rehau-2262l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant SR"><div class="color-swatch"><img src="images/external/interior.rehau.com/783b267dddfa6ef6.jpg" alt="Neve" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Neve</div><div class="color-code">2262L &middot; RAUVISIO surfaces — RAUVISIO brilliant SR</div></div></a>
+<a href="culori-detalii/rehau-5000b.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant SR"><div class="color-swatch"><img src="images/external/interior.rehau.com/1043ae0a41f8d83b.jpg" alt="Bianco" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Bianco</div><div class="color-code">5000B &middot; RAUVISIO surfaces — RAUVISIO brilliant SR</div></div></a>
+<a href="culori-detalii/rehau-1895l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant SR"><div class="color-swatch"><img src="images/external/interior.rehau.com/1043ae0a41f8d83b.jpg" alt="Bianco" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Bianco</div><div class="color-code">1895L &middot; RAUVISIO surfaces — RAUVISIO brilliant SR</div></div></a>
+<a href="culori-detalii/rehau-5026b.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant SR"><div class="color-swatch"><img src="images/external/interior.rehau.com/0752c030324fcb08.jpg" alt="Meringa" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Meringa</div><div class="color-code">5026B &middot; RAUVISIO surfaces — RAUVISIO brilliant SR</div></div></a>
+<a href="culori-detalii/rehau-1896l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant SR"><div class="color-swatch"><img src="images/external/interior.rehau.com/0752c030324fcb08.jpg" alt="Meringa" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Meringa</div><div class="color-code">1896L &middot; RAUVISIO surfaces — RAUVISIO brilliant SR</div></div></a>
+<a href="culori-detalii/rehau-2411l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant SR"><div class="color-swatch"><img src="images/external/interior.rehau.com/61cc25c0c63f94b7.jpg" alt="Nebbia" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Nebbia</div><div class="color-code">2411L &middot; RAUVISIO surfaces — RAUVISIO brilliant SR</div></div></a>
+<a href="culori-detalii/rehau-2412l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant SR"><div class="color-swatch"><img src="images/external/interior.rehau.com/61cc25c0c63f94b7.jpg" alt="Nebbia" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Nebbia</div><div class="color-code">2412L &middot; RAUVISIO surfaces — RAUVISIO brilliant SR</div></div></a>
+<a href="culori-detalii/rehau-1919l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant SR"><div class="color-swatch"><img src="images/external/interior.rehau.com/5f26092514307fe8.jpg" alt="Cemento" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Cemento</div><div class="color-code">1919L &middot; RAUVISIO surfaces — RAUVISIO brilliant SR</div></div></a>
+<a href="culori-detalii/rehau-1920l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant SR"><div class="color-swatch"><img src="images/external/interior.rehau.com/5f26092514307fe8.jpg" alt="Cemento" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Cemento</div><div class="color-code">1920L &middot; RAUVISIO surfaces — RAUVISIO brilliant SR</div></div></a>
+<a href="culori-detalii/rehau-2101l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant SR"><div class="color-swatch"><img src="images/external/interior.rehau.com/78f93150140489ad.jpg" alt="Roccia" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Roccia</div><div class="color-code">2101L &middot; RAUVISIO surfaces — RAUVISIO brilliant SR</div></div></a>
+<a href="culori-detalii/rehau-2104l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant SR"><div class="color-swatch"><img src="images/external/interior.rehau.com/78f93150140489ad.jpg" alt="Roccia" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Roccia</div><div class="color-code">2104L &middot; RAUVISIO surfaces — RAUVISIO brilliant SR</div></div></a>
+<a href="culori-detalii/rehau-2100l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant SR"><div class="color-swatch"><img src="images/external/interior.rehau.com/ca284f1974437545.jpg" alt="Grafite" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Grafite</div><div class="color-code">2100L &middot; RAUVISIO surfaces — RAUVISIO brilliant SR</div></div></a>
+<a href="culori-detalii/rehau-2103l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant SR"><div class="color-swatch"><img src="images/external/interior.rehau.com/ca284f1974437545.jpg" alt="Grafite" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Grafite</div><div class="color-code">2103L &middot; RAUVISIO surfaces — RAUVISIO brilliant SR</div></div></a>
+<a href="culori-detalii/rehau-5112b.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant SR"><div class="color-swatch"><img src="images/external/interior.rehau.com/88809ef4224fae9c.jpg" alt="Moro" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Moro</div><div class="color-code">5112B &middot; RAUVISIO surfaces — RAUVISIO brilliant SR</div></div></a>
+<a href="culori-detalii/rehau-1903l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant SR"><div class="color-swatch"><img src="images/external/interior.rehau.com/88809ef4224fae9c.jpg" alt="Moro" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Moro</div><div class="color-code">1903L &middot; RAUVISIO surfaces — RAUVISIO brilliant SR</div></div></a>
+<a href="culori-detalii/rehau-5335b.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant SR"><div class="color-swatch"><img src="images/external/interior.rehau.com/3c92e25cdb120bbe.jpg" alt="Magnolia" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Magnolia</div><div class="color-code">5335B &middot; RAUVISIO surfaces — RAUVISIO brilliant SR</div></div></a>
+<a href="culori-detalii/rehau-1897l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant SR"><div class="color-swatch"><img src="images/external/interior.rehau.com/3c92e25cdb120bbe.jpg" alt="Magnolia" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Magnolia</div><div class="color-code">1897L &middot; RAUVISIO surfaces — RAUVISIO brilliant SR</div></div></a>
+<a href="culori-detalii/rehau-1917l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant SR"><div class="color-swatch"><img src="images/external/interior.rehau.com/7aca03658ad80cb2.jpg" alt="Cappuccino" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Cappuccino</div><div class="color-code">1917L &middot; RAUVISIO surfaces — RAUVISIO brilliant SR</div></div></a>
+<a href="culori-detalii/rehau-1918l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant SR"><div class="color-swatch"><img src="images/external/interior.rehau.com/7aca03658ad80cb2.jpg" alt="Cappuccino" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Cappuccino</div><div class="color-code">1918L &middot; RAUVISIO surfaces — RAUVISIO brilliant SR</div></div></a>
+<a href="culori-detalii/rehau-5338b.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant SR"><div class="color-swatch"><img src="images/external/interior.rehau.com/f7ad79349450d924.jpg" alt="Cubanite metallic" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Cubanite metallic</div><div class="color-code">5338B &middot; RAUVISIO surfaces — RAUVISIO brilliant SR</div></div></a>
+<a href="culori-detalii/rehau-1898l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant SR"><div class="color-swatch"><img src="images/external/interior.rehau.com/f7ad79349450d924.jpg" alt="Cubanite metallic" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Cubanite metallic</div><div class="color-code">1898L &middot; RAUVISIO surfaces — RAUVISIO brilliant SR</div></div></a>
+<a href="culori-detalii/rehau-1678l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant SR"><div class="color-swatch"><img src="images/external/interior.rehau.com/27c6bd3d43adead4.jpg" alt="Rame metallic" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Rame metallic</div><div class="color-code">1678L &middot; RAUVISIO surfaces — RAUVISIO brilliant SR</div></div></a>
+<a href="culori-detalii/rehau-1904l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant SR"><div class="color-swatch"><img src="images/external/interior.rehau.com/27c6bd3d43adead4.jpg" alt="Rame metallic" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Rame metallic</div><div class="color-code">1904L &middot; RAUVISIO surfaces — RAUVISIO brilliant SR</div></div></a>
+<a href="culori-detalii/rehau-6339b.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant SR"><div class="color-swatch"><img src="images/external/interior.rehau.com/bfc8aa92af0889f7.jpg" alt="Gabbiano metallic" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Gabbiano metallic</div><div class="color-code">6339B &middot; RAUVISIO surfaces — RAUVISIO brilliant SR</div></div></a>
+<a href="culori-detalii/rehau-1900l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant SR"><div class="color-swatch"><img src="images/external/interior.rehau.com/bfc8aa92af0889f7.jpg" alt="Gabbiano metallic" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Gabbiano metallic</div><div class="color-code">1900L &middot; RAUVISIO surfaces — RAUVISIO brilliant SR</div></div></a>
+<a href="culori-detalii/rehau-6340b.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant SR"><div class="color-swatch"><img src="images/external/interior.rehau.com/7ee3d5dbb4d5d7d7.jpg" alt="Bigio metallic" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Bigio metallic</div><div class="color-code">6340B &middot; RAUVISIO surfaces — RAUVISIO brilliant SR</div></div></a>
+<a href="culori-detalii/rehau-1899l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant SR"><div class="color-swatch"><img src="images/external/interior.rehau.com/7ee3d5dbb4d5d7d7.jpg" alt="Bigio metallic" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Bigio metallic</div><div class="color-code">1899L &middot; RAUVISIO surfaces — RAUVISIO brilliant SR</div></div></a>
+<a href="culori-detalii/rehau-2102l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant SR"><div class="color-swatch"><img src="images/external/interior.rehau.com/48e068c53a1d3ec7.jpg" alt="Titanio" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Titanio</div><div class="color-code">2102L &middot; RAUVISIO surfaces — RAUVISIO brilliant SR</div></div></a>
+<a href="culori-detalii/rehau-2105l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO brilliant SR"><div class="color-swatch"><img src="images/external/interior.rehau.com/48e068c53a1d3ec7.jpg" alt="Titanio" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Titanio</div><div class="color-code">2105L &middot; RAUVISIO surfaces — RAUVISIO brilliant SR</div></div></a>
+<a href="culori-detalii/rehau-2587l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO crystal Deep"><div class="color-swatch"><img src="images/external/interior.rehau.com/31c9f8749d20aac1.jpg" alt="Oro Bianco" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Oro Bianco</div><div class="color-code">2587L &middot; RAUVISIO surfaces — RAUVISIO crystal Deep</div></div></a>
+<a href="culori-detalii/rehau-3146l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO crystal Deep"><div class="color-swatch"><img src="images/external/interior.rehau.com/a660d23e86a7ff02.jpg" alt="Luna" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Luna</div><div class="color-code">3146L &middot; RAUVISIO surfaces — RAUVISIO crystal Deep</div></div></a>
+<a href="culori-detalii/rehau-3147l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO crystal Deep"><div class="color-swatch"><img src="images/external/interior.rehau.com/0b807f0ed6a86047.jpg" alt="Torba" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Torba</div><div class="color-code">3147L &middot; RAUVISIO surfaces — RAUVISIO crystal Deep</div></div></a>
+<a href="culori-detalii/rehau-2406l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO crystal Deep"><div class="color-swatch"><img src="images/external/interior.rehau.com/77fa1330549f2cd7.jpg" alt="Terriccio" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Terriccio</div><div class="color-code">2406L &middot; RAUVISIO surfaces — RAUVISIO crystal Deep</div></div></a>
+<a href="culori-detalii/rehau-2586l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO crystal Deep"><div class="color-swatch"><img src="images/external/interior.rehau.com/a0e785a104100eb2.jpg" alt="Luminoso" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Luminoso</div><div class="color-code">2586L &middot; RAUVISIO surfaces — RAUVISIO crystal Deep</div></div></a>
+<a href="culori-detalii/rehau-2109l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO crystal Deep"><div class="color-swatch"><img src="images/external/interior.rehau.com/14beb113410d59e4.jpg" alt="Titanio" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Titanio</div><div class="color-code">2109L &middot; RAUVISIO surfaces — RAUVISIO crystal Deep</div></div></a>
+<a href="culori-detalii/rehau-2578l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO crystal Deep"><div class="color-swatch"><img src="images/external/interior.rehau.com/896a22479757e31c.jpg" alt="Aureo" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Aureo</div><div class="color-code">2578L &middot; RAUVISIO surfaces — RAUVISIO crystal Deep</div></div></a>
+<a href="culori-detalii/rehau-2588l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO crystal Deep"><div class="color-swatch"><img src="images/external/interior.rehau.com/4d86967f67f541bc.jpg" alt="Opale" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Opale</div><div class="color-code">2588L &middot; RAUVISIO surfaces — RAUVISIO crystal Deep</div></div></a>
+<a href="culori-detalii/rehau-2585l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO crystal Deep"><div class="color-swatch"><img src="images/external/interior.rehau.com/a994530ad3885dd5.jpg" alt="Basalto" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Basalto</div><div class="color-code">2585L &middot; RAUVISIO surfaces — RAUVISIO crystal Deep</div></div></a>
+<a href="culori-detalii/rehau-2584l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO crystal Deep"><div class="color-swatch"><img src="images/external/interior.rehau.com/d940010bc1c8ae61.jpg" alt="Galassia" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Galassia</div><div class="color-code">2584L &middot; RAUVISIO surfaces — RAUVISIO crystal Deep</div></div></a>
+<a href="culori-detalii/rehau-154318.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO fino"><div class="color-swatch"><img src="images/external/interior.rehau.com/7a7c89a32c99439d.png" alt="Ghiaccio" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Ghiaccio</div><div class="color-code">154318 &middot; RAUVISIO surfaces — RAUVISIO fino</div></div></a>
+<a href="culori-detalii/rehau-154326.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO fino"><div class="color-swatch"><img src="images/external/interior.rehau.com/7a7c89a32c99439d.png" alt="Ghiaccio" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Ghiaccio</div><div class="color-code">154326 &middot; RAUVISIO surfaces — RAUVISIO fino</div></div></a>
+<a href="culori-detalii/rehau-154319.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO fino"><div class="color-swatch"><img src="images/external/interior.rehau.com/5a70feedf479e8bc.png" alt="Crema" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Crema</div><div class="color-code">154319 &middot; RAUVISIO surfaces — RAUVISIO fino</div></div></a>
+<a href="culori-detalii/rehau-154327.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO fino"><div class="color-swatch"><img src="images/external/interior.rehau.com/5a70feedf479e8bc.png" alt="Crema" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Crema</div><div class="color-code">154327 &middot; RAUVISIO surfaces — RAUVISIO fino</div></div></a>
+<a href="culori-detalii/rehau-154320.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO fino"><div class="color-swatch"><img src="images/external/interior.rehau.com/03695f8dc014d76a.png" alt="Vaniglia" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Vaniglia</div><div class="color-code">154320 &middot; RAUVISIO surfaces — RAUVISIO fino</div></div></a>
+<a href="culori-detalii/rehau-154328.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO fino"><div class="color-swatch"><img src="images/external/interior.rehau.com/03695f8dc014d76a.png" alt="Vaniglia" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Vaniglia</div><div class="color-code">154328 &middot; RAUVISIO surfaces — RAUVISIO fino</div></div></a>
+<a href="culori-detalii/rehau-154321.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO fino"><div class="color-swatch"><img src="images/external/interior.rehau.com/4a04290bf8e2c2ba.png" alt="Pietra" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Pietra</div><div class="color-code">154321 &middot; RAUVISIO surfaces — RAUVISIO fino</div></div></a>
+<a href="culori-detalii/rehau-154329.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO fino"><div class="color-swatch"><img src="images/external/interior.rehau.com/4a04290bf8e2c2ba.png" alt="Pietra" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Pietra</div><div class="color-code">154329 &middot; RAUVISIO surfaces — RAUVISIO fino</div></div></a>
+<a href="culori-detalii/rehau-154322.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO fino"><div class="color-swatch"><img src="images/external/interior.rehau.com/32f6906707b69d79.png" alt="Corvo" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Corvo</div><div class="color-code">154322 &middot; RAUVISIO surfaces — RAUVISIO fino</div></div></a>
+<a href="culori-detalii/rehau-154330.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO fino"><div class="color-swatch"><img src="images/external/interior.rehau.com/32f6906707b69d79.png" alt="Corvo" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Corvo</div><div class="color-code">154330 &middot; RAUVISIO surfaces — RAUVISIO fino</div></div></a>
+<a href="culori-detalii/rehau-154323.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO fino"><div class="color-swatch"><img src="images/external/interior.rehau.com/aeed906de2f765c2.png" alt="Ombra" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Ombra</div><div class="color-code">154323 &middot; RAUVISIO surfaces — RAUVISIO fino</div></div></a>
+<a href="culori-detalii/rehau-154331.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO fino"><div class="color-swatch"><img src="images/external/interior.rehau.com/aeed906de2f765c2.png" alt="Ombra" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Ombra</div><div class="color-code">154331 &middot; RAUVISIO surfaces — RAUVISIO fino</div></div></a>
+<a href="culori-detalii/rehau-154324.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO fino"><div class="color-swatch"><img src="images/external/interior.rehau.com/4d9d0826b3d24a40.png" alt="Seta" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Seta</div><div class="color-code">154324 &middot; RAUVISIO surfaces — RAUVISIO fino</div></div></a>
+<a href="culori-detalii/rehau-154332.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO fino"><div class="color-swatch"><img src="images/external/interior.rehau.com/4d9d0826b3d24a40.png" alt="Seta" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Seta</div><div class="color-code">154332 &middot; RAUVISIO surfaces — RAUVISIO fino</div></div></a>
+<a href="culori-detalii/rehau-154325.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO fino"><div class="color-swatch"><img src="images/external/interior.rehau.com/fd3317905e158457.png" alt="Ardesia" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Ardesia</div><div class="color-code">154325 &middot; RAUVISIO surfaces — RAUVISIO fino</div></div></a>
+<a href="culori-detalii/rehau-154333.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO fino"><div class="color-swatch"><img src="images/external/interior.rehau.com/fd3317905e158457.png" alt="Ardesia" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Ardesia</div><div class="color-code">154333 &middot; RAUVISIO surfaces — RAUVISIO fino</div></div></a>
+<a href="culori-detalii/rehau-2263l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO fino"><div class="color-swatch"><img src="images/external/interior.rehau.com/3ebe1cbf2afb4477.jpg" alt="Avorio" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Avorio</div><div class="color-code">2263L &middot; RAUVISIO surfaces — RAUVISIO fino</div></div></a>
+<a href="culori-detalii/rehau-2265l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO fino"><div class="color-swatch"><img src="images/external/interior.rehau.com/48f9bb59ef4549f7.jpg" alt="Castagna" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Castagna</div><div class="color-code">2265L &middot; RAUVISIO surfaces — RAUVISIO fino</div></div></a>
+<a href="culori-detalii/rehau-2264l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO fino"><div class="color-swatch"><img src="images/external/interior.rehau.com/8a4cdf62d505caa0.jpg" alt="Argento" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Argento</div><div class="color-code">2264L &middot; RAUVISIO surfaces — RAUVISIO fino</div></div></a>
+<a href="culori-detalii/rehau-2266l.html" class="color-card" data-cat="RAUVISIO surfaces — RAUVISIO fino"><div class="color-swatch"><img src="images/external/interior.rehau.com/b708c3323fdbddf5.jpg" alt="Ferro" loading="lazy" decoding="async" width="180" height="180"></div><div class="color-info"><div class="color-name">Ferro</div><div class="color-code">2266L &middot; RAUVISIO surfaces — RAUVISIO fino</div></div></a>
+</div>
+<div class="no-results" id="noResults">Nu am găsit niciun decor.</div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <img src="otto-logo-v4.png" alt="OTTO">
+      <p>SC OTTO SRL — Furnizor de materiale și accesorii premium pentru mobilier. 20 de ani de experiență, trei sedii regionale, 16 furnizori parteneri.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Companie</h4>
+      <a href="index.html">Acasă</a>
+      <a href="furnizori.html">Furnizori</a>
+      <a href="catalog/index.html">Catalog produse</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="footer-col">
+      <h4>Servicii</h4>
+      <a href="furnizori.html">Materiale</a>
+      <a href="catalog/index.html">Accesorii</a>
+      <a href="formular-cote.html">Debitare PAL/MDF</a>
+      <a href="contact.html">Consultanță</a>
+    </div>
+    <div class="footer-col">
+      <h4>Locații</h4>
+      <a href="tel:0765831614">Timișoara · 0765 831 614</a>
+      <a href="tel:0730004094">Arad · 0730 004 094</a>
+      <a href="mailto:otto.comenzi@gmail.com">otto.comenzi@gmail.com</a>
+      <a href="contact.html">Adrese complete</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div>© 2026 SC OTTO SRL · Excelența Mobilierului · CUI 18784768 · J35/2002/2006</div>
+    <div class="footer-socials">
+      <a href="https://www.facebook.com/scottosrl/" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+      <a href="https://www.instagram.com/ottosrltimisoara/" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+    </div>
+    <div class="footer-legal">
+      <a href="confidentialitate.html">Confidențialitate</a>
+      <a href="termeni.html">Termeni</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  'use strict';
+  var nav = document.getElementById('mainNav');
+  if (nav) { var onScroll = function(){ nav.classList.toggle('scrolled', window.scrollY > 30); }; onScroll(); window.addEventListener('scroll', onScroll, { passive: true }); }
+  var toggle = document.getElementById('menuToggle'); var menu = document.getElementById('mobileMenu');
+  if (toggle && menu) {
+    toggle.addEventListener('click', function(){ var open = menu.classList.toggle('active'); toggle.classList.toggle('active'); document.body.style.overflow = open ? 'hidden' : ''; });
+    menu.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ menu.classList.remove('active'); toggle.classList.remove('active'); document.body.style.overflow = ''; }); });
+  }
+  document.querySelectorAll('.cat-tabs').forEach(function(tabsWrap){
+    var grid = document.querySelector('.color-grid');
+    if (!grid) return;
+    tabsWrap.querySelectorAll('.cat-tab').forEach(function(tab){
+      tab.addEventListener('click', function(){
+        tabsWrap.querySelectorAll('.cat-tab').forEach(function(t){ t.classList.remove('active'); });
+        tab.classList.add('active');
+        var cat = tab.dataset.cat;
+        grid.querySelectorAll('.color-card').forEach(function(card){
+          if (cat === 'all' || card.dataset.cat === cat) card.classList.remove('hidden');
+          else card.classList.add('hidden');
+        });
+      });
+    });
+  });
+  var search = document.getElementById('searchInput');
+  var noRes = document.getElementById('noResults');
+  if (search) {
+    var debounce;
+    search.addEventListener('input', function(){
+      clearTimeout(debounce);
+      debounce = setTimeout(function(){
+        var q = search.value.trim().toLowerCase();
+        var anyShown = false;
+        document.querySelectorAll('.color-card').forEach(function(card){
+          if (!q) { card.classList.remove('hidden'); anyShown = true; return; }
+          var name = (card.querySelector('.color-name')?.textContent || '').toLowerCase();
+          var code = (card.querySelector('.color-code')?.textContent || '').toLowerCase();
+          if (name.indexOf(q) >= 0 || code.indexOf(q) >= 0) { card.classList.remove('hidden'); anyShown = true; }
+          else card.classList.add('hidden');
+        });
+        if (noRes) noRes.style.display = anyShown ? 'none' : 'block';
+      }, 150);
+    });
+  }
+})();
+(function(){
+  var ITEMS_PER_PAGE = 30;
+  var grid = document.querySelector('.color-grid');
+  if (!grid) return;
+  var cards = Array.from(grid.querySelectorAll('.color-card'));
+  if (cards.length <= ITEMS_PER_PAGE) return;
+  var wrap = document.createElement('div');
+  wrap.className = 'pagination-wrap';
+  wrap.id = 'pagWrap';
+  grid.parentNode.insertBefore(wrap, grid.nextSibling);
+  var state = { page: 1, filtered: cards };
+  function getVisible() {
+    var q = (document.getElementById('searchInput')?.value || '').trim().toLowerCase();
+    var activeCat = document.querySelector('.cat-tab.active')?.dataset.cat || 'all';
+    return cards.filter(function(c){
+      if (activeCat !== 'all' && c.dataset.cat !== activeCat) return false;
+      if (q) {
+        var name = (c.querySelector('.color-name')?.textContent || '').toLowerCase();
+        var code = (c.querySelector('.color-code')?.textContent || '').toLowerCase();
+        if (name.indexOf(q) < 0 && code.indexOf(q) < 0) return false;
+      }
+      return true;
+    });
+  }
+  function render() {
+    state.filtered = getVisible();
+    var totalPages = Math.max(1, Math.ceil(state.filtered.length / ITEMS_PER_PAGE));
+    if (state.page > totalPages) state.page = totalPages;
+    var start = (state.page - 1) * ITEMS_PER_PAGE;
+    var end = start + ITEMS_PER_PAGE;
+    cards.forEach(function(c){ c.classList.add('hidden'); });
+    state.filtered.slice(start, end).forEach(function(c){ c.classList.remove('hidden'); });
+    if (totalPages <= 1) { wrap.innerHTML = ''; return; }
+    var html = '';
+    html += '<button class="pag-btn" data-act="prev"' + (state.page === 1 ? ' disabled' : '') + ' aria-label="Pagina anterioară"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg></button>';
+    html += '<span class="pag-info">Pagina <strong style="color:var(--text);font-weight:500;">' + state.page + '</strong> / ' + totalPages + ' &middot; ' + state.filtered.length + ' decoruri</span>';
+    var pages = [];
+    var add = function(n){ if (pages.indexOf(n) < 0 && n >= 1 && n <= totalPages) pages.push(n); };
+    add(1); add(2); add(state.page - 1); add(state.page); add(state.page + 1); add(totalPages - 1); add(totalPages);
+    pages.sort(function(a,b){ return a - b; });
+    var last = 0;
+    pages.forEach(function(n){
+      if (n - last > 1) html += '<span class="pag-ellipsis">…</span>';
+      html += '<button class="pag-btn' + (n === state.page ? ' active' : '') + '" data-page="' + n + '">' + n + '</button>';
+      last = n;
+    });
+    html += '<button class="pag-btn" data-act="next"' + (state.page === totalPages ? ' disabled' : '') + ' aria-label="Pagina următoare"><svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg></button>';
+    wrap.innerHTML = html;
+    wrap.querySelectorAll('.pag-btn').forEach(function(b){
+      b.addEventListener('click', function(){
+        if (b.disabled || b.classList.contains('active')) return;
+        if (b.dataset.act === 'prev') state.page--;
+        else if (b.dataset.act === 'next') state.page++;
+        else state.page = parseInt(b.dataset.page, 10);
+        render();
+        document.querySelector('.color-grid')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+  }
+  document.querySelectorAll('.cat-tab').forEach(function(t){
+    t.addEventListener('click', function(){ setTimeout(function(){ state.page = 1; render(); }, 0); });
+  });
+  var search = document.getElementById('searchInput');
+  if (search) { search.addEventListener('input', function(){ setTimeout(function(){ state.page = 1; render(); }, 200); }); }
+  render();
+})();
+</script>
+<script>
+(function(){
+  var loader = document.getElementById('loader');
+  if (!loader) return;
+  var hide = function(){ loader.classList.add('gone'); setTimeout(function(){ loader.remove(); }, 700); };
+  if (document.readyState === 'complete') hide();
+  else window.addEventListener('load', function(){ setTimeout(hide, 250); });
+  setTimeout(hide, 3500);
+})();
+</script>
+</body>
+</html>

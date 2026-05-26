@@ -1,0 +1,60 @@
+{
+  "name": "OTTO Mobilier — Accesorii și Feronerie",
+  "short_name": "OTTO",
+  "description": "Furnizor de accesorii pentru mobilier din Timișoara și Arad. Feronerie, balamale, glisiere, mânere de la Blum, Häfele, Egger.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFF8D6",
+  "theme_color": "#FF8800",
+  "lang": "ro",
+  "dir": "ltr",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "favicon-32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "favicon-64.png",
+      "sizes": "64x64",
+      "type": "image/png"
+    },
+    {
+      "src": "favicon-128.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "otto-logo-v4.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "categories": ["business", "shopping"],
+  "shortcuts": [
+    {
+      "name": "Catalog produse",
+      "short_name": "Catalog",
+      "description": "Vezi cele 588 produse din catalog",
+      "url": "/catalog/index.html",
+      "icons": [{ "src": "favicon-128.png", "sizes": "128x128" }]
+    },
+    {
+      "name": "Contact",
+      "short_name": "Contact",
+      "description": "Sună sau trimite mesaj",
+      "url": "/contact.html",
+      "icons": [{ "src": "favicon-128.png", "sizes": "128x128" }]
+    },
+    {
+      "name": "Formular cote",
+      "short_name": "Cote",
+      "description": "Descarcă fișa de cote PAL",
+      "url": "/formular-cote.html",
+      "icons": [{ "src": "favicon-128.png", "sizes": "128x128" }]
+    }
+  ]
+}
